@@ -1,0 +1,2129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Techtonicstack Agency — Digital Growth, Engineered in Layers</title>
+<meta name="description" content="Techtonicstack Agency builds seismic digital growth: SEO, digital marketing, web development, graphic design, branding and mobile apps. Led by SEO specialist Kamrunnaha Poly." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TECHTONICSTACK AGENCY — Seismic / Strata design system
+   Signature: molten fault-line gradient seam + shifting plates
+   ============================================================ */
+:root{
+  --ink:#F6F7FB;--ink-2:#EEF0F7;--surface:#FFFFFF;--surface-2:#F2F3FA;
+  --line:rgba(29,24,74,.10);--line-2:rgba(29,24,74,.18);
+  --text:#141334;--muted:#615c86;--muted-2:#a7a3c4;--body:#3b3760;
+  --c1:#6d5dfc;--c2:#8e7dff;--c3:#22c7df;
+  --magma:#6d5dfc;--plasma:#7d6bfd;--mantle:#22c7df;
+  --accent:#6d5dfc;--accent2:#22c7df;
+  --seam:linear-gradient(135deg,#6d5dfc 0%,#8e7dff 48%,#22c7df 100%);
+  --seam-v:linear-gradient(180deg,#6d5dfc 0%,#8e7dff 48%,#22c7df 100%);
+  --glow:0 14px 44px rgba(109,93,252,.30);
+  --shadow:0 1px 2px rgba(29,24,74,.05),0 10px 30px rgba(29,24,74,.06);
+  --shadow-lg:0 30px 70px rgba(29,24,74,.14);
+  --font-display:'Syne',sans-serif;--font-body:'Manrope',sans-serif;--font-mono:'Space Mono',monospace;
+  --maxw:1240px;--ease:cubic-bezier(.16,1,.3,1);--radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--text);font-family:var(--font-body);font-weight:400;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.no-scroll{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--plasma);color:#fff}
+
+.bg-field{position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:radial-gradient(900px 600px at 12% -8%,rgba(109,93,252,.10),transparent 60%),radial-gradient(800px 620px at 100% 0%,rgba(109,93,252,.08),transparent 55%),radial-gradient(1000px 800px at 50% 120%,rgba(34,199,223,.07),transparent 60%),var(--ink)}
+.bg-strata{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.7;
+  background-image:repeating-linear-gradient(180deg,transparent 0 118px,rgba(16,22,34,.022) 118px 119px);
+  mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent)}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 26px}
+.eyebrow{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:.6em}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--seam)}
+.seam-line{height:2px;background:var(--seam);border:0;opacity:.85}
+.grad-text{background:var(--seam);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.section{padding:120px 0;position:relative}
+.section-tight{padding:86px 0}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:800;line-height:1.02;letter-spacing:-.02em}
+.h-xl{font-size:clamp(2.4rem,6vw,4.4rem)}
+.h-lg{font-size:clamp(1.8rem,3.6vw,2.9rem)}
+.h-md{font-size:clamp(1.3rem,2.3vw,1.8rem);letter-spacing:-.01em}
+p.lead{font-size:clamp(1.05rem,1.6vw,1.28rem);color:var(--muted);max-width:60ch}
+
+.btn{display:inline-flex;align-items:center;gap:.7em;font-weight:700;font-size:.95rem;padding:15px 26px;border-radius:100px;position:relative;transition:transform .5s var(--ease),box-shadow .5s var(--ease);white-space:nowrap}
+.btn-seam{background:var(--seam);color:#fff;box-shadow:var(--glow)}
+.btn-seam:hover{transform:translateY(-3px);box-shadow:0 0 60px rgba(109,93,252,.5)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--text)}
+.btn-ghost:hover{border-color:var(--plasma);transform:translateY(-3px)}
+.btn .arrow{transition:transform .4s var(--ease)}
+.btn:hover .arrow{transform:translate(4px,-4px)}
+
+.header{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .5s var(--ease),border-color .5s var(--ease)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 26px;max-width:var(--maxw);margin:0 auto;transition:padding .4s var(--ease)}
+.header.scrolled{background:rgba(255,255,255,.78);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(16,24,40,.06)}
+.header.scrolled .header-inner{padding:12px 26px}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--font-display);font-weight:800;font-size:1.12rem;letter-spacing:-.02em;z-index:2}
+.brand .mark{width:30px;height:30px;position:relative;flex:none}
+.brand .mark span{position:absolute;inset:0;border-radius:7px;background:var(--seam)}
+.brand .mark span:nth-child(2){transform:translate(4px,4px) scale(.72);opacity:.55;mix-blend-mode:screen}
+.brand small{display:block;font-family:var(--font-mono);font-size:.56rem;letter-spacing:.24em;color:var(--muted);font-weight:400;text-transform:uppercase;margin-top:2px}
+
+.nav{display:flex;align-items:center;gap:4px}
+.nav-link{padding:10px 15px;font-weight:600;font-size:.93rem;color:var(--muted);border-radius:10px;transition:color .3s,background .3s;position:relative;display:inline-flex;align-items:center;gap:6px}
+.nav-link:hover,.nav-link.active{color:var(--text)}
+.nav-link.active::after{content:"";position:absolute;left:15px;right:15px;bottom:4px;height:2px;background:var(--seam);border-radius:2px}
+.nav-item{position:relative}
+.nav-caret{font-size:.6rem;opacity:.7;transition:transform .3s}
+.nav-item:hover .nav-caret{transform:rotate(180deg)}
+
+.mega{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(10px);width:660px;background:rgba(255,255,255,.97);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--line);border-radius:20px;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:6px;opacity:0;visibility:hidden;transition:opacity .35s var(--ease),transform .35s var(--ease),visibility .35s;box-shadow:var(--shadow-lg);z-index:120}
+.nav-item:hover .mega{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.mega::before{content:"";position:absolute;top:-16px;left:0;right:0;height:16px}
+.mega-head{grid-column:1 / -1;display:flex;justify-content:space-between;align-items:center;padding:6px 12px 12px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.mega-item{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:13px;transition:background .3s}
+.mega-item:hover{background:var(--surface-2)}
+.mega-num{font-family:var(--font-mono);font-size:.72rem;color:var(--plasma);font-weight:700;padding-top:2px}
+.mega-item h5{font-family:var(--font-display);font-weight:700;font-size:1rem;margin-bottom:2px}
+.mega-item p{font-size:.78rem;color:var(--muted);line-height:1.4}
+
+.burger{display:none;flex-direction:column;gap:5px;padding:10px;z-index:130}
+.burger span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:.4s var(--ease)}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:110;background:var(--ink);padding:96px 26px 40px;overflow-y:auto;transform:translateY(-100%);transition:transform .6s var(--ease);display:flex;flex-direction:column;gap:4px}
+.mobile-menu.open{transform:translateY(0)}
+.m-link{padding:16px 6px;font-family:var(--font-display);font-weight:700;font-size:1.5rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left}
+.m-sub a{display:block;padding:12px 6px 12px 18px;color:var(--muted);font-size:1.05rem;font-weight:600;border-bottom:1px solid var(--line)}
+.m-acc-body{max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
+.m-acc.open .m-acc-body{max-height:600px}
+.m-acc .nav-caret{font-size:.8rem;transition:transform .4s}
+.m-acc.open .nav-caret{transform:rotate(180deg)}
+
+.hero{min-height:90vh;display:flex;align-items:center;position:relative;padding:150px 0 100px;overflow:hidden}
+.hero-seis{position:absolute;left:0;right:0;top:52%;transform:translateY(-50%);z-index:0;opacity:.55;pointer-events:none}
+.hero-inner{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.8rem);line-height:.98;letter-spacing:-.03em}
+.hero .word{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.05em}
+.hero .word i{display:inline-block;font-style:normal;transform:translateY(110%);animation:rise .9s var(--ease) forwards}
+@keyframes rise{to{transform:translateY(0)}}
+.hero-tag{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:34px;align-items:center}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:42px}
+.hero-scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-family:var(--font-mono);font-size:.68rem;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:10px;z-index:2;animation:floaty 2.4s ease-in-out infinite;white-space:nowrap}
+@keyframes floaty{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(7px)}}
+.hero-scroll .dot{width:6px;height:6px;border-radius:50%;background:var(--plasma);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:.3;transform:scale(1)}50%{opacity:1;transform:scale(1.6)}}
+.mag{display:inline-flex;align-items:baseline;gap:8px;padding:8px 16px;border:1px solid var(--line-2);border-radius:100px;font-family:var(--font-mono);font-size:.78rem;color:var(--muted)}
+.mag b{font-size:1rem;color:var(--text)}
+
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;overflow:hidden;white-space:nowrap;background:var(--ink-2)}
+.marquee-track{display:inline-flex;gap:0;animation:slide 34s linear infinite;will-change:transform}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{font-family:var(--font-display);font-weight:700;font-size:1.5rem;color:var(--muted-2);display:inline-flex;align-items:center;gap:52px;padding-right:52px}
+.marquee span::after{content:"◆";color:var(--plasma);font-size:.8rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal-d1{transition-delay:.08s}.reveal-d2{transition-delay:.16s}.reveal-d3{transition-delay:.24s}.reveal-d4{transition-delay:.32s}
+
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:56px;flex-wrap:wrap}
+.sec-head .h-lg{max-width:16ch}
+
+.svc-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.svc-row{display:grid;grid-template-columns:80px 1fr auto;gap:24px;align-items:center;padding:34px 8px;border-bottom:1px solid var(--line);transition:background .5s var(--ease),padding-left .5s var(--ease);position:relative;overflow:hidden;text-align:left;width:100%}
+.svc-row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--seam);transform:scaleY(0);transform-origin:top;transition:transform .5s var(--ease)}
+.svc-row:hover{background:var(--surface);padding-left:22px}
+.svc-row:hover::before{transform:scaleY(1)}
+.svc-num{font-family:var(--font-mono);font-size:.95rem;color:var(--muted)}
+.svc-row:hover .svc-num{color:var(--plasma)}
+.svc-name{font-family:var(--font-display);font-weight:800;font-size:clamp(1.5rem,3.4vw,2.6rem);letter-spacing:-.02em}
+.svc-desc{color:var(--muted);font-size:.92rem;margin-top:6px;max-width:52ch}
+.svc-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{font-family:var(--font-mono);font-size:.68rem;padding:5px 11px;border:1px solid var(--line);border-radius:100px;color:var(--muted);letter-spacing:.04em}
+.svc-go{width:52px;height:52px;border-radius:50%;border:1px solid var(--line-2);display:flex;align-items:center;justify-content:center;font-size:1.1rem;transition:.5s var(--ease);flex:none}
+.svc-row:hover .svc-go{background:var(--seam);border-color:transparent;transform:rotate(-45deg)}
+
+.grid{display:grid;gap:20px}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .5s var(--ease),border-color .5s,background .5s,box-shadow .5s;position:relative;overflow:hidden;text-align:left;width:100%;box-shadow:var(--shadow)}
+.card:hover{transform:translateY(-6px);border-color:var(--line-2);background:var(--surface);box-shadow:var(--shadow-lg)}
+.card .k{font-family:var(--font-mono);font-size:.72rem;color:var(--plasma);letter-spacing:.1em}
+.card h3{font-size:1.35rem;margin:14px 0 10px}
+.card p{color:var(--muted);font-size:.92rem}
+.card-link{cursor:pointer}
+.card-link .go{position:absolute;top:22px;right:22px;opacity:0;transform:translate(6px,-6px);transition:.4s var(--ease);color:var(--plasma)}
+.card-link:hover .go{opacity:1;transform:none}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.stat{background:var(--ink-2);padding:36px 26px}
+.stat .n{font-family:var(--font-display);font-weight:800;font-size:clamp(2.2rem,4vw,3.4rem);line-height:1}
+.stat .l{color:var(--muted);font-size:.85rem;margin-top:8px}
+
+.strata{display:flex;flex-direction:column;gap:2px}
+.strata-row{display:grid;grid-template-columns:120px 1fr;gap:30px;padding:32px 0;border-top:1px solid var(--line);align-items:start}
+.strata-row .idx{font-family:var(--font-mono);font-size:.85rem;color:var(--plasma)}
+.strata-row h4{font-size:1.5rem;margin-bottom:8px}
+.strata-row p{color:var(--muted);max-width:60ch}
+
+.pf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pf-card{display:block;border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:4/3;cursor:pointer;border:1px solid var(--line);background:var(--surface)}
+.pf-item{display:block}
+.pf-thumb{position:absolute;inset:0;transition:transform .8s var(--ease)}
+.pf-card:hover .pf-thumb{transform:scale(1.06)}
+.pf-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(11,13,18,.92))}
+.pf-meta{position:absolute;left:0;right:0;bottom:0;padding:22px;z-index:2}
+.pf-meta .cat{font-family:var(--font-mono);font-size:.68rem;color:#fff;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
+.pf-meta h4{font-size:1.3rem;margin-top:6px;color:#fff}
+.pf-meta .cl{color:rgba(255,255,255,.75);font-size:.82rem;margin-top:2px}
+.pf-go{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;background:rgba(11,13,18,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;border:1px solid var(--line-2);z-index:2;opacity:0;transform:scale(.7);transition:.5s var(--ease)}
+.pf-card:hover .pf-go{opacity:1;transform:none}
+.pf-filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:38px}
+.pf-filter{padding:9px 18px;border:1px solid var(--line);border-radius:100px;font-size:.85rem;font-weight:600;color:var(--muted);transition:.3s}
+.pf-filter.active,.pf-filter:hover{color:var(--text);border-color:var(--plasma);background:var(--surface)}
+.tg{width:100%;height:100%}
+
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.blog-card{display:block;cursor:pointer;border-bottom:1px solid var(--line);padding-bottom:22px;text-align:left}
+.blog-thumb{aspect-ratio:16/10;border-radius:14px;overflow:hidden;margin-bottom:20px;position:relative}
+.blog-thumb .tg{transition:transform .8s var(--ease)}
+.blog-card:hover .blog-thumb .tg{transform:scale(1.05)}
+.blog-card .cat{font-family:var(--font-mono);font-size:.68rem;color:var(--plasma);letter-spacing:.1em;text-transform:uppercase}
+.blog-card h3{font-size:1.32rem;margin:12px 0 10px;transition:color .3s}
+.blog-card:hover h3{color:var(--plasma)}
+.blog-card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:12px;margin-top:14px;font-family:var(--font-mono)}
+
+.crumb{display:flex;gap:8px;align-items:center;font-family:var(--font-mono);font-size:.76rem;color:var(--muted);flex-wrap:wrap;margin-bottom:26px}
+.crumb a:hover{color:var(--plasma)}
+.crumb .sep{color:var(--muted-2)}
+.detail-hero{padding:150px 0 60px;position:relative}
+.detail-hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:start}
+.deliverables{list-style:none;display:flex;flex-direction:column;gap:2px}
+.deliverables li{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line);align-items:baseline}
+.deliverables li .n{font-family:var(--font-mono);font-size:.78rem;color:var(--plasma)}
+.deliverables li b{font-family:var(--font-display);font-weight:700;font-size:1.1rem;display:block}
+.deliverables li p{color:var(--muted);font-size:.9rem;margin-top:3px}
+.side-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;position:sticky;top:100px;box-shadow:var(--shadow)}
+.side-card h4{font-size:1.15rem;margin-bottom:6px}
+.side-card .row{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-size:.9rem;gap:10px}
+.side-card .row span:first-child{color:var(--muted)}
+
+.article{max-width:720px;margin:0 auto}
+.article p{color:#c7ccd6;font-size:1.08rem;margin:22px 0;line-height:1.8}
+.article h2{font-size:1.8rem;margin:44px 0 10px}
+.article h3{font-size:1.35rem;margin:32px 0 8px}
+.article ul{margin:18px 0 18px 22px;color:#c7ccd6}
+.article li{margin:8px 0}
+.article blockquote{border-left:3px solid var(--plasma);padding:6px 0 6px 24px;margin:30px 0;font-family:var(--font-display);font-size:1.4rem;font-weight:700;line-height:1.3;color:var(--text)}
+
+.about-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:center}
+.founder{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:34px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.founder .avatar{width:88px;height:88px;border-radius:20px;background:var(--seam);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:2rem;color:#fff;margin-bottom:20px}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.team-card{text-align:left}
+.team-av{aspect-ratio:1;border-radius:16px;margin-bottom:16px;display:flex;align-items:flex-end;padding:16px;font-family:var(--font-display);font-weight:800;font-size:1.4rem;color:#fff}
+.mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mv{padding:44px;border-radius:var(--radius);border:1px solid var(--line);position:relative;overflow:hidden}
+.mv.mission{background:linear-gradient(135deg,rgba(34,199,223,.12),transparent)}
+.mv.vision{background:linear-gradient(135deg,rgba(109,93,252,.12),transparent)}
+.mv .ic{font-size:1.6rem;margin-bottom:18px}
+.mv h3{font-size:1.7rem;margin-bottom:12px}
+.mv p{color:var(--muted)}
+
+.map-wrap{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);height:460px;position:relative}
+.map-wrap iframe{width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05)}
+.loc-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:stretch}
+.loc-info{display:flex;flex-direction:column;gap:2px}
+.loc-item{padding:22px 0;border-top:1px solid var(--line)}
+.loc-item .k{font-family:var(--font-mono);font-size:.72rem;color:var(--plasma);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:6px}
+.loc-item .v{font-size:1.1rem;font-weight:600}
+
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1 / -1}
+.field label{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.field input,.field select,.field textarea{background:var(--ink-2);border:1px solid var(--line);border-radius:12px;padding:15px 16px;color:var(--text);font-family:var(--font-body);font-size:1rem;transition:border-color .3s,box-shadow .3s;width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--plasma);box-shadow:0 0 0 3px rgba(109,93,252,.12)}
+.field textarea{resize:vertical;min-height:140px}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238B93A3' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.form-ok{display:none;padding:40px;text-align:center;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(135deg,rgba(109,93,252,.08),transparent)}
+.form-ok.show{display:block;animation:rise2 .6s var(--ease)}
+@keyframes rise2{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.err{color:var(--magma);font-size:.74rem;font-family:var(--font-mono);display:none}
+.field.invalid .err{display:block}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--magma)}
+
+.cta-band{border-radius:26px;padding:70px 50px;text-align:center;position:relative;overflow:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 340px at 50% 130%,rgba(109,93,252,.14),transparent 70%)}
+.cta-band>*{position:relative;z-index:2}
+
+.footer{border-top:1px solid var(--line);background:var(--ink-2);padding:80px 0 34px;position:relative;margin-top:40px}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-bottom:56px;border-bottom:1px solid var(--line)}
+.footer h5{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+.footer a{display:block;color:var(--muted);padding:7px 0;font-size:.92rem;transition:color .3s}
+.footer a:hover{color:var(--text)}
+.footer-brand p{color:var(--muted);max-width:34ch;margin:18px 0 22px;font-size:.94rem}
+.social{display:flex;gap:10px}
+.social a{width:40px;height:40px;border:1px solid var(--line-2);border-radius:50%;display:flex;align-items:center;justify-content:center;padding:0;font-family:var(--font-mono);font-size:.7rem}
+.social a:hover{background:var(--seam);border-color:transparent;color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;gap:20px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);font-family:var(--font-mono)}
+.footer-big{font-family:var(--font-display);font-weight:800;font-size:clamp(1.8rem,7vw,5rem);line-height:.9;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px var(--line-2);text-align:center;margin-top:46px;user-select:none;overflow:hidden;white-space:nowrap}
+
+.cursor{position:fixed;width:8px;height:8px;border-radius:50%;background:var(--plasma);pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .3s,height .3s;box-shadow:0 0 12px rgba(109,93,252,.5)}
+.cursor-ring{position:fixed;width:38px;height:38px;border:1.5px solid var(--line-2);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .4s var(--ease),height .4s var(--ease),border-color .4s}
+body.cursor-hover .cursor-ring{width:60px;height:60px;border-color:var(--plasma)}
+
+.preload{position:fixed;inset:0;z-index:9000;background:var(--ink);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:22px;transition:opacity .8s var(--ease),visibility .8s}
+.preload.done{opacity:0;visibility:hidden}
+.preload .pl-name{font-family:var(--font-display);font-weight:800;font-size:clamp(1.6rem,5vw,3rem);letter-spacing:-.02em;overflow:hidden}
+.preload .pl-bar{width:200px;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
+.preload .pl-bar i{display:block;height:100%;width:0;background:var(--seam);animation:load 1.6s var(--ease) forwards}
+@keyframes load{to{width:100%}}
+.pl-pct{font-family:var(--font-mono);font-size:.74rem;color:var(--muted);letter-spacing:.2em}
+
+#app.leaving{opacity:0;transform:translateY(18px);transition:opacity .3s ease,transform .3s ease}
+#app{transition:opacity .5s var(--ease),transform .5s var(--ease)}
+
+@media(max-width:1024px){
+  .two-col{grid-template-columns:1fr;gap:40px}
+  .about-hero{grid-template-columns:1fr;gap:34px}
+  .loc-grid{grid-template-columns:1fr}
+  .g-4,.team-grid{grid-template-columns:repeat(2,1fr)}
+  .pf-grid,.blog-grid{grid-template-columns:repeat(2,1fr)}
+  .mega{width:520px}
+  .side-card{position:static}
+}
+@media(max-width:760px){
+  .section{padding:80px 0}
+  .nav,.header .btn{display:none}
+  .burger{display:flex}
+  .cursor,.cursor-ring{display:none!important}
+  .g-2,.g-3,.g-4,.team-grid,.pf-grid,.blog-grid,.mv-grid,.form-grid,.footer-top{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .svc-row{grid-template-columns:44px 1fr;gap:14px}
+  .svc-go{display:none}
+  .strata-row{grid-template-columns:1fr;gap:8px}
+  .detail-hero{padding:120px 0 40px}
+  .cta-band{padding:48px 24px}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1 / -1}
+  .sec-head{margin-bottom:38px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+  .cursor,.cursor-ring{display:none!important}
+}
+/* ---------- image media with brand tint ---------- */
+.media{position:relative;overflow:hidden;border-radius:var(--radius);background:var(--surface-2)}
+.media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s var(--ease)}
+.media::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(109,93,252,.28),rgba(34,199,223,.14));mix-blend-mode:multiply;opacity:.5;transition:opacity .6s}
+.media:hover img{transform:scale(1.06)}
+.media:hover::after{opacity:.2}
+.media-tag{position:absolute;left:16px;top:14px;z-index:2;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(20,19,52,.5);backdrop-filter:blur(6px);padding:6px 11px;border-radius:100px}
+
+/* GSAP text lines */
+.gsap-line{display:block;overflow:hidden}
+.split-word{display:inline-block;will-change:transform,opacity}
+[data-parallax]{will-change:transform}
+
+/* ---------- SERVICE VARIANT: Digital Marketing (metrics/funnel) ---------- */
+.funnel{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.funnel-step{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.funnel-step .fl{font-family:var(--font-display);font-weight:700;font-size:1.15rem}
+.funnel-step .fv{font-family:var(--font-mono);color:var(--accent);font-weight:700}
+.funnel-step:nth-child(1){width:100%}.funnel-step:nth-child(2){width:88%}.funnel-step:nth-child(3){width:74%}.funnel-step:nth-child(4){width:58%}.funnel-step:nth-child(5){width:42%}
+.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.metric{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:var(--shadow)}
+.metric .mn{font-family:var(--font-display);font-weight:800;font-size:2.4rem;line-height:1}
+.metric .ml{color:var(--muted);font-size:.85rem;margin-top:6px}
+
+/* ---------- SERVICE VARIANT: Web Dev (code/browser window) ---------- */
+.window{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-lg);background:#0f1020}
+.window-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#171833;border-bottom:1px solid rgba(255,255,255,.08)}
+.window-bar i{width:11px;height:11px;border-radius:50%;background:#3a3b5c;display:block}
+.window-bar i:nth-child(1){background:#ff5f57}.window-bar i:nth-child(2){background:#febc2e}.window-bar i:nth-child(3){background:#28c840}
+.window-bar .url{margin-left:12px;font-family:var(--font-mono);font-size:.72rem;color:#8b8db5;background:#0f1020;padding:5px 12px;border-radius:100px}
+.code{padding:22px;font-family:var(--font-mono);font-size:.82rem;line-height:1.9;color:#c9cbf0;overflow-x:auto}
+.code .kw{color:#8e7dff}.code .fn{color:#22c7df}.code .st{color:#9be7a0}.code .cm{color:#5b5d86}
+.perf-bar{height:10px;border-radius:100px;background:var(--ink-2);overflow:hidden;margin-top:8px}
+.perf-bar i{display:block;height:100%;background:var(--seam);border-radius:100px}
+.stack-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stack-item{border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center;font-family:var(--font-mono);font-size:.8rem;background:var(--surface);color:var(--muted)}
+
+/* ---------- SERVICE VARIANT: Graphic Design (masonry gallery) ---------- */
+.masonry{columns:3;column-gap:16px}
+.masonry .media{margin-bottom:16px;break-inside:avoid;display:block}
+.masonry .media:nth-child(3n+1){aspect-ratio:4/5}
+.masonry .media:nth-child(3n+2){aspect-ratio:1}
+.masonry .media:nth-child(3n){aspect-ratio:4/3}
+
+/* ---------- SERVICE VARIANT: Branding (palette + big type) ---------- */
+.brand-hero-type{font-family:var(--font-display);font-weight:800;font-size:clamp(2.4rem,7vw,5rem);line-height:.92;letter-spacing:-.03em}
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.swatch{aspect-ratio:3/4;border-radius:14px;display:flex;align-items:flex-end;padding:14px;font-family:var(--font-mono);font-size:.66rem;color:#fff;box-shadow:var(--shadow)}
+.logo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.logo-cell{aspect-ratio:16/10;border:1px solid var(--line);border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--surface);font-family:var(--font-display);font-weight:800;font-size:1.4rem;box-shadow:var(--shadow)}
+
+/* ---------- SERVICE VARIANT: Mobile (device mockup) ---------- */
+.device{width:270px;max-width:78vw;aspect-ratio:9/19;border-radius:38px;border:10px solid #14133a;background:#0f1020;position:relative;overflow:hidden;box-shadow:var(--shadow-lg);margin:0 auto}
+.device::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:38%;height:22px;background:#14133a;border-radius:0 0 16px 16px;z-index:3}
+.device .screen{position:absolute;inset:0}
+.device .screen img{width:100%;height:100%;object-fit:cover}
+.device-row{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.feature-list{list-style:none;display:flex;flex-direction:column;gap:2px}
+.feature-list li{display:flex;gap:14px;padding:18px 0;border-top:1px solid var(--line);align-items:flex-start}
+.feature-list li .fi{width:38px;height:38px;border-radius:11px;background:var(--seam);flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-mono);font-size:.8rem}
+.feature-list li b{font-family:var(--font-display);font-weight:700;display:block;margin-bottom:2px}
+.feature-list li p{color:var(--muted);font-size:.9rem}
+
+/* ---------- section intro band ---------- */
+.band{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:52px;box-shadow:var(--shadow)}
+.pill-row{display:flex;gap:10px;flex-wrap:wrap}
+.pill{padding:8px 16px;border:1px solid var(--line);border-radius:100px;font-size:.82rem;font-weight:600;color:var(--muted);background:var(--surface)}
+.faq-item{border-top:1px solid var(--line);padding:24px 0;cursor:pointer}
+.faq-item h4{font-size:1.15rem;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.faq-item .fa-body{max-height:0;overflow:hidden;transition:max-height .5s var(--ease);color:var(--muted)}
+.faq-item.open .fa-body{max-height:300px;padding-top:12px}
+.faq-item .fa-ic{color:var(--accent);transition:transform .4s;font-family:var(--font-mono)}
+.faq-item.open .fa-ic{transform:rotate(45deg)}
+
+/* ---------- professional footer ---------- */
+.footer-cta{border-bottom:1px solid var(--line);padding-bottom:64px;margin-bottom:56px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end}
+.footer-cta h2{font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.04}
+.newsletter{display:flex;gap:10px;margin-top:18px}
+.newsletter input{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:100px;padding:14px 20px;color:var(--text);font-family:var(--font-body)}
+.newsletter input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(109,93,252,.12)}
+.footer-cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid var(--line)}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.badge{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.06em;padding:6px 12px;border:1px solid var(--line);border-radius:8px;color:var(--muted)}
+@media(max-width:1024px){.masonry{columns:2}.metric-grid,.stack-grid,.logo-grid{grid-template-columns:repeat(2,1fr)}.swatches{grid-template-columns:repeat(5,1fr)}.device-row{grid-template-columns:1fr;gap:40px}.footer-cta,.footer-cols{grid-template-columns:1fr}}
+@media(max-width:760px){.masonry{columns:1}.metric-grid,.stack-grid,.logo-grid,.footer-cols{grid-template-columns:1fr}.swatches{grid-template-columns:repeat(3,1fr)}.band{padding:32px 24px}.footer-cols{grid-template-columns:1fr 1fr}}
+/* ---------- advanced animation helpers ---------- */
+.scroll-prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--seam);z-index:200;transition:width .1s linear}
+.word-mask{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.word-mask .wi{display:inline-block;will-change:transform}
+[data-clip]{clip-path:inset(0 0 0 0)}
+.magnetic{will-change:transform}
+
+/* footer CTA actions (fixed button) */
+.footer-actions{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.footer-actions .btn-seam{align-self:flex-start}
+.nl-block{width:100%}
+.nl-block .nl-cap{font-family:var(--font-mono);font-size:.7rem;color:var(--muted);letter-spacing:.06em;margin-bottom:10px}
+@media(max-width:1024px){.footer-actions{align-items:stretch}.footer-actions .btn-seam{align-self:stretch;justify-content:center}}
+/* keep footer buttons/brand/social from inheriting generic link styles */
+.footer .brand{display:flex;color:var(--text);padding:0}
+.footer .footer-actions .btn{display:inline-flex;padding:15px 26px;font-size:.95rem;width:auto}
+.footer .footer-actions .btn-seam{color:#fff}
+.footer .newsletter .btn-ghost{color:var(--text)}
+.footer .social a{padding:0;color:var(--muted)}
+.footer .social a:hover{color:#fff}
+/* Lenis smooth scroll */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+/* video showreel */
+.reel{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-lg);aspect-ratio:16/9;background:#0f1020;will-change:transform,opacity}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(109,93,252,.20),rgba(34,199,223,.08));mix-blend-mode:multiply;pointer-events:none}
+.reel-tag{position:absolute;left:20px;top:18px;z-index:2;font-family:var(--font-mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:rgba(20,19,52,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:7px 13px;border-radius:100px}
+.reel-cap{position:absolute;left:22px;bottom:22px;z-index:2;color:#fff}
+.reel-cap h3{font-size:1.3rem}
+.reel-cap p{font-size:.85rem;opacity:.85}
+.reel-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.portrait{aspect-ratio:4/5;border-radius:var(--radius)}
+@media(max-width:760px){.reel-stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="scroll-prog" id="scrollProg"></div>
+<div class="bg-field"></div>
+<div class="bg-strata"></div>
+
+<div class="preload" id="preload">
+  <div class="pl-name grad-text">TECHTONICSTACK</div>
+  <div class="pl-bar"><i></i></div>
+  <div class="pl-pct" id="plPct">00%</div>
+</div>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="#/" class="brand" data-cursor>
+      <span class="mark"><span></span><span></span></span>
+      <span>Techtonicstack<small>Digital Agency</small></span>
+    </a>
+    <nav class="nav" id="desktopNav"></nav>
+    <a href="#/contact" class="btn btn-seam" data-cursor>Start a project <span class="arrow">↗</span></a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu"></div>
+
+<main id="app"></main>
+
+<footer class="footer" id="footer"></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.14/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+/* ============================================================
+   TECHTONICSTACK AGENCY — single-page app
+   ============================================================ */
+'use strict';
+
+/* ---------- imagery (copyright-safe free stock via Lorem Picsum / Unsplash license) ---------- */
+function IMG(seed,w,h){ return `https://picsum.photos/seed/tts-${encodeURIComponent(seed)}/${w}/${h}`; }
+/* real human portraits (Unsplash license), with picsum fallback on error */
+function uImg(id,w,h){ return `https://images.unsplash.com/photo-${id}?w=${w||800}&h=${h||1000}&q=80&auto=format&fit=crop&crop=faces`; }
+function portraitImg(id,seed,w,h,label){
+  const fb = IMG(seed,w||800,h||1000);
+  return `<img loading="lazy" src="${uImg(id,w,h)}" onerror="this.onerror=null;this.src='${fb}'" alt="${label||''}">`;
+}
+const FACES = {
+  founder:'1573496359142-b8d87734a5a2',
+  w1:'1580489944761-15a19d654956', w2:'1544005313-94ddf0286df2', w3:'1438761681033-6461ffad8d80',
+  m1:'1500648767791-00dcc994a43e', m2:'1507003211169-0a1dd7228f2d'
+};
+function media(seed,label,w,h,cls){
+  return `<div class="media ${cls||''}">
+    <img loading="lazy" src="${IMG(seed,w||900,h||700)}" alt="${label||''}">
+    ${label?`<span class="media-tag">${label}</span>`:''}
+  </div>`;
+}
+/* brand gradient block (fallback / decorative) */
+function tg(seed, label){
+  const ang = 120 + (seed*37)%60;
+  return `<div class="tg" style="background:linear-gradient(${ang}deg,#6d5dfc,#8e7dff 48%,#22c7df);position:relative">
+    <svg viewBox="0 0 400 300" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:.3;mix-blend-mode:overlay">
+      <path d="M0,${120+(seed*13)%80} C120,${60+(seed*7)%60} 220,${180+(seed*11)%60} 400,${100+(seed*17)%80} L400,300 L0,300 Z" fill="rgba(255,255,255,.3)"/>
+    </svg>
+    ${label?`<span style="position:absolute;left:18px;top:16px;font-family:var(--font-mono);font-size:.62rem;letter-spacing:.18em;color:rgba(255,255,255,.9);text-transform:uppercase">${label}</span>`:''}
+  </div>`;
+}
+
+/* ============================================================
+   SERVICE NODES  (flat registry keyed by slug, supports nesting)
+   ============================================================ */
+const NODES = {};
+function node(o){ NODES[o.slug] = o; return o.slug; }
+
+/* --- 01 DIGITAL MARKETING --- */
+node({slug:'digital-marketing',parent:null,num:'01',kind:'Service',title:'Digital Marketing',
+  tagline:'Data-driven growth, engineered layer by layer.',
+  intro:'We turn attention into pipeline. From search to social, every channel is measured, tested and stacked into a compounding growth system — not a set of disconnected campaigns.',
+  bullets:[
+    ['Full-funnel strategy','Awareness to conversion mapped to real revenue, not vanity metrics.'],
+    ['Channel orchestration','Search, paid social and organic working as one connected engine.'],
+    ['Analytics & attribution','Clean tracking, dashboards and monthly reporting you actually understand.'],
+    ['Continuous testing','Creative, copy and audience experiments on a fixed cadence.']
+  ],
+  children:['seo','google-ads','facebook-ads','linkedin','instagram'],
+  meta:{Timeline:'Ongoing / retainer',Ideal:'Growth-stage brands',Deliverable:'Monthly growth sprint'}});
+
+node({slug:'seo',parent:'digital-marketing',num:'',kind:'Digital Marketing',title:'SEO',
+  tagline:'Rank where your buyers are already searching.',
+  intro:'Our founder is an SEO specialist, and search is the foundation of everything we build. We combine technical fixes, content architecture and authority building into rankings that hold — and traffic that converts.',
+  bullets:[
+    ['Technical SEO audit','Core Web Vitals, crawlability, indexation and site architecture.'],
+    ['Keyword & intent mapping','Topics matched to real search intent and buyer stage.'],
+    ['On-page optimization','Titles, structure, internal links and schema done right.'],
+    ['Content & authority','Editorial plans and link building that compound over time.'],
+    ['Local & technical fixes','From Google Business Profile to structured data.']
+  ],children:[],
+  meta:{Timeline:'3–6 months to peak',Focus:'Organic revenue',Deliverable:'SEO growth roadmap'}});
+
+node({slug:'google-ads',parent:'digital-marketing',kind:'Digital Marketing',title:'Google Ads',
+  tagline:'Buy intent that is ready to convert.',
+  intro:'High-intent search traffic, managed to a target cost per acquisition. We structure campaigns for profit, not just clicks.',
+  bullets:[['Search & Shopping','Campaigns built around commercial-intent keywords.'],['Conversion tracking','Accurate CPA and ROAS measurement from day one.'],['Bid & budget strategy','Spend allocated to what actually returns.'],['Landing page alignment','Ad-to-page message match for higher quality scores.']],
+  children:[],meta:{Timeline:'2–4 week ramp',Focus:'Cost per acquisition',Deliverable:'Managed ad account'}});
+
+node({slug:'facebook-ads',parent:'digital-marketing',kind:'Digital Marketing',title:'Facebook Ad Campaign',
+  tagline:'Stop the scroll, then move them down the funnel.',
+  intro:'Meta advertising across Facebook and Instagram placements — creative, audiences and retargeting built as one system.',
+  bullets:[['Audience architecture','Cold, warm and retargeting layers that work together.'],['Creative testing','Static, video and UGC angles tested weekly.'],['Full-funnel campaigns','Prospecting through to conversion and retention.'],['Pixel & CAPI setup','Reliable tracking even after privacy changes.']],
+  children:[],meta:{Timeline:'Ongoing',Focus:'Return on ad spend',Deliverable:'Managed Meta account'}});
+
+node({slug:'linkedin',parent:'digital-marketing',kind:'Digital Marketing',title:'LinkedIn Marketing',
+  tagline:'Reach the decision-makers, not the noise.',
+  intro:'B2B demand generation and thought leadership on the platform where buying committees actually spend their time.',
+  bullets:[['B2B lead gen','Precise targeting by role, company and seniority.'],['Thought leadership','Founder and brand content that builds trust.'],['Lead-gen forms','Native forms wired to your CRM.'],['ABM support','Account-based sequences for high-value targets.']],
+  children:[],meta:{Timeline:'Ongoing',Focus:'Qualified B2B leads',Deliverable:'LinkedIn growth program'}});
+
+node({slug:'instagram',parent:'digital-marketing',kind:'Digital Marketing',title:'Instagram Marketing',
+  tagline:'Build a brand people actually want to follow.',
+  intro:'Organic and paid Instagram working together — content that grows the audience and campaigns that convert it.',
+  bullets:[['Content strategy','Reels, carousels and stories mapped to a monthly calendar.'],['Community growth','Consistent, on-brand publishing and engagement.'],['Influencer collabs','Sourcing and managing creator partnerships.'],['Paid amplification','Boosting what works to reach new audiences.']],
+  children:[],meta:{Timeline:'Ongoing',Focus:'Audience & sales',Deliverable:'Instagram content engine'}});
+
+/* --- 02 WEB DEVELOPMENT --- */
+node({slug:'web-development',parent:null,num:'02',kind:'Service',title:'Web Development',
+  tagline:'Fast, scalable sites and apps built to convert.',
+  intro:'Whether you need a flexible CMS your team can run, or a fully custom product, we build web experiences that load fast, rank well and turn visitors into customers.',
+  bullets:[
+    ['Performance-first','Core Web Vitals and speed treated as features, not afterthoughts.'],
+    ['SEO-ready builds','Clean markup, structured data and crawlable architecture.'],
+    ['Scalable foundations','Codebases and CMS setups that grow with you.'],
+    ['Conversion design','Layouts engineered around a clear business goal.']
+  ],
+  children:['cms','custom'],
+  meta:{Timeline:'4–10 weeks',Ideal:'Brands & startups',Deliverable:'Launch-ready website'}});
+
+node({slug:'cms',parent:'web-development',kind:'Web Development',title:'CMS',
+  tagline:'A website your team can actually manage.',
+  intro:'Content-managed websites on the platform that fits your workflow. You get full control to publish, edit and grow without a developer on standby.',
+  bullets:[['Platform selection','We match the CMS to your team and goals.'],['Custom themes','Designed to your brand, not a stock template.'],['Editor training','Your team leaves knowing how to run the site.'],['Maintenance plans','Updates, backups and security handled.']],
+  children:['wordpress','squarespace','wix','shopify'],
+  meta:{Timeline:'3–6 weeks',Focus:'Ease of editing',Deliverable:'Managed CMS site'}});
+
+node({slug:'wordpress',parent:'cms',kind:'CMS',title:'WordPress',
+  tagline:'The flexible workhorse of the web.',
+  intro:'Custom WordPress builds — fast, secure and tailored to your brand, with none of the plugin bloat that slows most sites down.',
+  bullets:[['Custom theme development','Hand-built, lightweight and on-brand.'],['WooCommerce','Full e-commerce when you need to sell.'],['Speed optimization','Caching, image handling and clean code.'],['Security hardening','Protected against the common attack vectors.']],
+  children:[],meta:{Platform:'WordPress',Timeline:'3–5 weeks',Deliverable:'Custom WP site'}});
+
+node({slug:'squarespace',parent:'cms',kind:'CMS',title:'Squarespace',
+  tagline:'Polished and effortless to run.',
+  intro:'Beautifully designed Squarespace sites for brands that want a premium look with a simple editing experience.',
+  bullets:[['Custom design','Templates pushed well beyond the defaults.'],['Code injection','Custom styling and functionality where needed.'],['Commerce setup','Products, checkout and shipping configured.'],['Editor handover','So you can update everything yourself.']],
+  children:[],meta:{Platform:'Squarespace',Timeline:'2–4 weeks',Deliverable:'Squarespace site'}});
+
+node({slug:'wix',parent:'cms',kind:'CMS',title:'Wix',
+  tagline:'Flexible design, fast to launch.',
+  intro:'Wix and Wix Studio builds that balance visual flexibility with quick turnaround for small businesses and campaigns.',
+  bullets:[['Wix Studio builds','Responsive, modern layouts.'],['Custom interactions','Animations and dynamic content.'],['SEO configuration','Meta, structure and performance basics.'],['Team enablement','Editing walkthrough included.']],
+  children:[],meta:{Platform:'Wix',Timeline:'2–3 weeks',Deliverable:'Wix site'}});
+
+node({slug:'shopify',parent:'cms',kind:'CMS',title:'Shopify',
+  tagline:'Commerce that scales with your catalogue.',
+  intro:'Conversion-focused Shopify stores — from theme customization to full custom storefronts built to sell.',
+  bullets:[['Theme customization','Brand-perfect, conversion-optimized storefronts.'],['App & checkout setup','The right stack without the clutter.'],['Product architecture','Collections and navigation that convert.'],['Speed & CRO','Fast pages and tested purchase flows.']],
+  children:[],meta:{Platform:'Shopify',Timeline:'3–6 weeks',Deliverable:'Shopify store'}});
+
+node({slug:'custom',parent:'web-development',kind:'Web Development',title:'Custom',
+  tagline:'When off-the-shelf simply will not do.',
+  intro:'Fully bespoke websites and applications built from the ground up for teams with specific product, performance or integration needs.',
+  bullets:[['Custom architecture','Built exactly around your requirements.'],['Modern stack','Fast, maintainable, future-proof code.'],['API integrations','Connected to the tools you already use.'],['Ongoing support','A partner beyond launch day.']],
+  children:['custom-website','custom-mobile-app'],
+  meta:{Timeline:'6–12 weeks',Focus:'Bespoke needs',Deliverable:'Custom build'}});
+
+node({slug:'custom-website',parent:'custom',kind:'Custom',title:'Custom Website',
+  tagline:'A site engineered around your exact goals.',
+  intro:'Hand-coded, high-performance websites and web apps — no template ceilings, no compromises on speed or design.',
+  bullets:[['Bespoke front-end','Pixel-accurate, animated and fast.'],['Headless & CMS options','Content flexibility with front-end freedom.'],['Performance budget','Speed treated as a hard requirement.'],['Accessibility','Built to modern a11y standards.']],
+  children:[],meta:{Type:'Custom Website',Timeline:'6–10 weeks',Deliverable:'Bespoke website'}});
+
+node({slug:'custom-mobile-app',parent:'custom',kind:'Custom',title:'Mobile App',
+  tagline:'Native-feeling apps, one codebase.',
+  intro:'Cross-platform mobile applications that ship to iOS and Android together — designed, built and supported end to end.',
+  bullets:[['Cross-platform build','One codebase, both stores.'],['Product design','UX flows and UI designed for retention.'],['Backend & APIs','Auth, data and integrations handled.'],['Store launch','Submission and release managed.']],
+  children:[],meta:{Type:'Mobile App',Timeline:'8–14 weeks',Deliverable:'iOS + Android app'}});
+
+/* --- 03 GRAPHIC DESIGN --- */
+node({slug:'graphic-design',parent:null,num:'03',kind:'Service',title:'Graphic Design',
+  tagline:'Visual work that carries your brand everywhere.',
+  intro:'Design that does a job — stops the scroll, explains the offer, closes the deal. Every asset is on-brand, consistent and built for its channel.',
+  bullets:[
+    ['On-brand systems','Every asset consistent with your identity.'],
+    ['Channel-ready','Sized and formatted for where it lives.'],
+    ['Fast turnaround','Reliable delivery on a predictable cadence.'],
+    ['Source files','You keep full editable ownership.']
+  ],
+  children:['social-media-creatives','print-design','presentation-design'],
+  meta:{Timeline:'Project or retainer',Ideal:'Brands & marketers',Deliverable:'Design assets'}});
+
+node({slug:'social-media-creatives',parent:'graphic-design',kind:'Graphic Design',title:'Social Media Creatives',
+  tagline:'Thumb-stopping content, on schedule.',
+  intro:'A steady stream of scroll-stopping posts, stories and ad creatives designed to grow and convert your audience.',
+  bullets:[['Post & story sets','Consistent, on-brand monthly packs.'],['Ad creatives','Static and motion built to convert.'],['Templates','Editable kits your team can reuse.'],['Motion graphics','Reels and animated posts.']],
+  children:[],meta:{Timeline:'Monthly packs',Focus:'Engagement',Deliverable:'Creative pack'}});
+
+node({slug:'print-design',parent:'graphic-design',kind:'Graphic Design',title:'Print Design',
+  tagline:'Tangible design that feels premium.',
+  intro:'Brochures, packaging, signage and stationery — print-ready files that look as good in hand as on screen.',
+  bullets:[['Brochures & flyers','Editorial layouts that read well.'],['Packaging','Design that sells on the shelf.'],['Stationery','Cards, letterheads and collateral.'],['Print-ready files','Bleed, CMYK and specs handled.']],
+  children:[],meta:{Timeline:'1–3 weeks',Focus:'Physical brand',Deliverable:'Print files'}});
+
+node({slug:'presentation-design',parent:'graphic-design',kind:'Graphic Design',title:'Presentation Design',
+  tagline:'Decks that win the room.',
+  intro:'Investor, sales and pitch decks designed to make your story clear, credible and impossible to ignore.',
+  bullets:[['Pitch & sales decks','Narrative and design working together.'],['Data visualization','Numbers made instantly readable.'],['Templates','Reusable master slides for your team.'],['Narrative shaping','Structure that builds to the ask.']],
+  children:[],meta:{Timeline:'1–2 weeks',Focus:'Persuasion',Deliverable:'Slide deck'}});
+
+/* --- 04 BRANDING --- */
+node({slug:'branding',parent:null,num:'04',kind:'Service',title:'Branding',
+  tagline:'A distinct identity people remember.',
+  intro:'We build brands with a clear point of view — from the mark to the messaging — so you look unmistakable and stay consistent everywhere.',
+  bullets:[
+    ['Strategy first','Positioning before pixels.'],
+    ['Distinct identity','A look that could only be yours.'],
+    ['Consistency system','Rules that keep the brand coherent.'],
+    ['Launch support','Everything you need to go live.']
+  ],
+  children:['logo-design','brand-style-guide','brand-launch-kit'],
+  meta:{Timeline:'3–6 weeks',Ideal:'New & rebranding',Deliverable:'Brand identity'}});
+
+node({slug:'logo-design',parent:'branding',kind:'Branding',title:'Logo Design',
+  tagline:'The mark that anchors everything.',
+  intro:'Distinctive, versatile logo systems designed to work at every size and in every context — timeless, not trendy.',
+  bullets:[['Concept exploration','Multiple directions to react to.'],['Full logo system','Primary, secondary and marks.'],['Every format','Files for print, web and app.'],['Usage rules','How and where to use it.']],
+  children:[],meta:{Timeline:'2–3 weeks',Focus:'Recognition',Deliverable:'Logo suite'}});
+
+node({slug:'brand-style-guide',parent:'branding',kind:'Branding',title:'Brand Style Guide',
+  tagline:'One source of truth for your brand.',
+  intro:'A complete guideline document so everyone — internal or agency — applies your brand consistently, forever.',
+  bullets:[['Logo & spacing','Clear rules for every use.'],['Color & type','Palettes and typographic scale.'],['Voice & tone','How the brand should sound.'],['Do & do-not','Guardrails that keep it clean.']],
+  children:[],meta:{Timeline:'2–3 weeks',Focus:'Consistency',Deliverable:'Guideline doc'}});
+
+node({slug:'brand-launch-kit',parent:'branding',kind:'Branding',title:'Brand Launch Kit',
+  tagline:'Everything you need to go live.',
+  intro:'A ready-to-deploy pack of assets so your new brand shows up polished across every touchpoint from day one.',
+  bullets:[['Social kit','Profiles, banners and templates.'],['Stationery','Cards, signatures and docs.'],['Launch assets','Announcement graphics and copy.'],['Template library','Editable files for the team.']],
+  children:[],meta:{Timeline:'2–4 weeks',Focus:'Go-live',Deliverable:'Asset kit'}});
+
+/* --- 05 MOBILE APP DEVELOPMENT --- */
+node({slug:'mobile-app-development',parent:null,num:'05',kind:'Service',title:'Mobile App Development',
+  tagline:'Apps people keep on their home screen.',
+  intro:'From idea to the app stores — we design, build and launch mobile products with the UX polish and reliability users expect.',
+  bullets:[
+    ['Product design','UX flows built for retention.'],
+    ['Reliable engineering','Stable, tested, maintainable code.'],
+    ['Cross-platform','iOS and Android from one codebase.'],
+    ['Launch & support','Store submission and beyond.']
+  ],
+  children:['ios-app','android-app','cross-platform-app','app-ui-ux'],
+  meta:{Timeline:'8–16 weeks',Ideal:'Startups & brands',Deliverable:'Live mobile app'}});
+
+node({slug:'ios-app',parent:'mobile-app-development',kind:'Mobile App',title:'iOS App',
+  tagline:'Built for the Apple ecosystem.',
+  intro:'Native-quality iOS apps that feel right at home on iPhone and iPad, from design through App Store launch.',
+  bullets:[['iOS UX','Interface that follows Apple patterns.'],['Performance','Smooth, responsive and battery-aware.'],['App Store launch','Submission and review handled.'],['Updates','Ongoing releases and support.']],
+  children:[],meta:{Platform:'iOS',Timeline:'8–12 weeks',Deliverable:'iOS app'}});
+
+node({slug:'android-app',parent:'mobile-app-development',kind:'Mobile App',title:'Android App',
+  tagline:'Reaching the world\u2019s largest platform.',
+  intro:'Android apps engineered for the huge diversity of devices, with Material design and Play Store best practices baked in.',
+  bullets:[['Material design','Clean, familiar Android UX.'],['Device coverage','Tested across screen sizes.'],['Play Store launch','Listing and release managed.'],['Support','Maintenance and updates.']],
+  children:[],meta:{Platform:'Android',Timeline:'8–12 weeks',Deliverable:'Android app'}});
+
+node({slug:'cross-platform-app',parent:'mobile-app-development',kind:'Mobile App',title:'Cross-Platform App',
+  tagline:'Both stores, one build.',
+  intro:'React Native and Flutter apps that ship to iOS and Android together — faster to market, cheaper to maintain.',
+  bullets:[['Shared codebase','One team, both platforms.'],['Native feel','Performance close to native.'],['Faster delivery','Launch sooner, iterate faster.'],['Lower cost','One build to maintain.']],
+  children:[],meta:{Platform:'iOS + Android',Timeline:'8–14 weeks',Deliverable:'Cross-platform app'}});
+
+node({slug:'app-ui-ux',parent:'mobile-app-development',kind:'Mobile App',title:'App UI/UX Design',
+  tagline:'Design that makes apps effortless.',
+  intro:'Product design for mobile — research, flows, wireframes and polished UI that make your app intuitive and sticky.',
+  bullets:[['User flows','Journeys mapped before pixels.'],['Wireframes','Structure validated early.'],['UI design','Beautiful, usable interfaces.'],['Prototypes','Clickable flows to test.']],
+  children:[],meta:{Focus:'Product design',Timeline:'3–5 weeks',Deliverable:'App design system'}});
+
+const TOP_SERVICES = ['digital-marketing','web-development','graphic-design','branding','mobile-app-development'];
+
+function crumbTrail(slug){
+  const t = []; let cur = slug;
+  while(cur){ t.unshift(cur); cur = NODES[cur] && NODES[cur].parent; }
+  return t;
+}
+
+/* ============================================================
+   PORTFOLIO  (21 items)
+   ============================================================ */
+const PORTFOLIO = [
+  {id:1,title:'Aurora Skincare',client:'Aurora Beauty Co.',cat:'Branding',year:'2024',tags:['Branding','Logo','Packaging'],
+    summary:'A full rebrand for a clean-beauty label moving into retail.',
+    challenge:'Aurora had a loyal online following but no cohesive identity to survive on a crowded retail shelf.',
+    solution:'We rebuilt the identity from positioning outward — a warm, botanical system with a flexible mark and packaging that reads instantly at arm\u2019s length.',
+    result:'Retail launch across 120 stores with a 34% lift in shelf pickup during in-store tests.'},
+  {id:2,title:'Northwind SaaS',client:'Northwind Analytics',cat:'Web Development',year:'2024',tags:['Web','Custom','SEO'],
+    summary:'A custom marketing site and docs portal for a data platform.',
+    challenge:'Their old site loaded slowly and buried the product story under jargon.',
+    solution:'A custom, performance-first build with a clear narrative, interactive product tour and SEO-clean architecture.',
+    result:'Page load cut by 61% and organic demo requests up 2.4x in four months.'},
+  {id:3,title:'Bloom & Co.',client:'Bloom Florists',cat:'Web Development',year:'2023',tags:['Shopify','E-commerce'],
+    summary:'A Shopify storefront for a same-day flower delivery brand.',
+    challenge:'Checkout friction was killing same-day orders on mobile.',
+    solution:'A streamlined Shopify build with location-aware delivery windows and a two-tap checkout.',
+    result:'Mobile conversion rate up 48% and average order value up 19%.'},
+  {id:4,title:'Vertex Fitness',client:'Vertex Studios',cat:'Digital Marketing',year:'2024',tags:['Meta Ads','SEO','Social'],
+    summary:'A full-funnel growth program for a boutique gym chain.',
+    challenge:'Rising ad costs and flat membership growth across three locations.',
+    solution:'We rebuilt tracking, layered SEO for local intent and restructured Meta campaigns around retention.',
+    result:'Cost per lead down 41% with a full waitlist at two of three studios.'},
+  {id:5,title:'Meridian Finance',client:'Meridian Capital',cat:'Branding',year:'2023',tags:['Branding','Guidelines'],
+    summary:'A trustworthy identity system for a wealth advisory firm.',
+    challenge:'A dated brand that felt out of step with younger high-earners.',
+    solution:'A restrained, confident identity with a complete guideline system for consistency across advisors.',
+    result:'Adopted firm-wide across 40 advisors with a refreshed pitch experience.'},
+  {id:6,title:'Kite Mobile',client:'Kite Technologies',cat:'Mobile App Development',year:'2024',tags:['iOS','Android','UI/UX'],
+    summary:'A cross-platform habit-tracking app from concept to launch.',
+    challenge:'A great idea with no product design and a tight runway to launch.',
+    solution:'End-to-end product design and a cross-platform build shipped to both stores in twelve weeks.',
+    result:'40k downloads in the first quarter with a 4.7 average rating.'},
+  {id:7,title:'Saffron Table',client:'Saffron Restaurants',cat:'Graphic Design',year:'2023',tags:['Print','Menu','Social'],
+    summary:'Menus, signage and social creatives for a restaurant group.',
+    challenge:'Inconsistent design across five locations diluted the brand.',
+    solution:'A unified print and social system with editable templates per location.',
+    result:'A consistent brand across all sites and a 3x jump in social engagement.'},
+  {id:8,title:'Pulse Health',client:'Pulse Clinics',cat:'Web Development',year:'2024',tags:['WordPress','SEO'],
+    summary:'A WordPress site and local SEO program for a clinic network.',
+    challenge:'Invisible in local search and hard for patients to book.',
+    solution:'A fast WordPress build with clean booking flows and location-level local SEO.',
+    result:'First-page rankings in eight service areas and bookings up 57%.'},
+  {id:9,title:'Nova Streetwear',client:'Nova Apparel',cat:'Digital Marketing',year:'2024',tags:['Instagram','Meta Ads'],
+    summary:'An Instagram-led launch for a streetwear drop model.',
+    challenge:'A new label with zero audience and a drop-based sales model.',
+    solution:'Organic content plus paid amplification engineered around hype cycles and waitlists.',
+    result:'First three drops sold out with a 12k-strong engaged following.'},
+  {id:10,title:'Atlas Logistics',client:'Atlas Freight',cat:'Web Development',year:'2023',tags:['Custom','Web App'],
+    summary:'A custom quote-and-track portal for a freight company.',
+    challenge:'Manual quoting slowed sales and frustrated customers.',
+    solution:'A custom web app with instant quotes and live shipment tracking.',
+    result:'Quote turnaround cut from hours to seconds; support tickets down 30%.'},
+  {id:11,title:'Ember Coffee',client:'Ember Roasters',cat:'Branding',year:'2024',tags:['Branding','Packaging','Launch'],
+    summary:'A brand and launch kit for a specialty coffee roaster.',
+    challenge:'Exceptional coffee with packaging that hid it.',
+    solution:'A warm, tactile identity and a launch kit ready for retail and wholesale.',
+    result:'Landed in 60 cafes within six months of launch.'},
+  {id:12,title:'Lumen Learning',client:'Lumen EdTech',cat:'Mobile App Development',year:'2023',tags:['iOS','UI/UX'],
+    summary:'An iOS learning app with a focus on daily retention.',
+    challenge:'Users installed the app but rarely came back.',
+    solution:'A redesign around streaks, micro-lessons and gentle nudges.',
+    result:'Day-30 retention up from 8% to 26%.'},
+  {id:13,title:'Verde Living',client:'Verde Interiors',cat:'Graphic Design',year:'2024',tags:['Print','Brochure','Deck'],
+    summary:'A print catalogue and sales deck for an interiors studio.',
+    challenge:'Beautiful work, forgettable sales materials.',
+    solution:'An editorial catalogue and a persuasive pitch deck that let the work breathe.',
+    result:'Close rate on premium projects up noticeably within a quarter.'},
+  {id:14,title:'Orbit Payments',client:'Orbit Fintech',cat:'Digital Marketing',year:'2024',tags:['LinkedIn','B2B','SEO'],
+    summary:'A B2B demand program for a payments startup.',
+    challenge:'A technical product with a long, committee-based sales cycle.',
+    solution:'LinkedIn thought leadership plus SEO for high-intent B2B queries.',
+    result:'Qualified pipeline up 3x with a lower blended cost per lead.'},
+  {id:15,title:'Coastal Realty',client:'Coastal Homes',cat:'Web Development',year:'2023',tags:['Squarespace','SEO'],
+    summary:'A Squarespace site and local SEO for a realty group.',
+    challenge:'A dated site that didn\u2019t show listings well on mobile.',
+    solution:'A clean Squarespace build with strong listing pages and local SEO.',
+    result:'Organic enquiries up 44% year over year.'},
+  {id:16,title:'Nimbus Weather',client:'Nimbus Apps',cat:'Mobile App Development',year:'2024',tags:['Cross-Platform','UI/UX'],
+    summary:'A cross-platform weather app with a distinct visual language.',
+    challenge:'A saturated category with lookalike apps.',
+    solution:'A bold, animated interface and a cross-platform build for a fast launch.',
+    result:'Featured in two app-store roundups in launch month.'},
+  {id:17,title:'Harvest Foods',client:'Harvest Market',cat:'Branding',year:'2023',tags:['Branding','Logo'],
+    summary:'An identity refresh for a grocery delivery brand.',
+    challenge:'Growth had outpaced a hobby-project logo.',
+    solution:'A friendly, scalable identity ready for trucks, apps and packaging.',
+    result:'A cohesive brand across every customer touchpoint.'},
+  {id:18,title:'Titan Legal',client:'Titan Partners',cat:'Graphic Design',year:'2024',tags:['Deck','Print'],
+    summary:'A pitch deck and collateral system for a law firm.',
+    challenge:'Dense, text-heavy documents that lost prospects.',
+    solution:'A clear visual hierarchy and a persuasive, well-paced deck.',
+    result:'Shortened the firm\u2019s new-client pitch cycle.'},
+  {id:19,title:'Solace Wellness',client:'Solace Spa',cat:'Digital Marketing',year:'2024',tags:['SEO','Social','Google Ads'],
+    summary:'A local growth program for a wellness spa.',
+    challenge:'Fully dependent on one referral source.',
+    solution:'Local SEO, Google Ads and social working together to diversify demand.',
+    result:'A balanced booking mix and a 2x jump in new-client visits.'},
+  {id:20,title:'Forge Studio',client:'Forge Creative',cat:'Web Development',year:'2023',tags:['Custom','Portfolio'],
+    summary:'A custom animated portfolio site for a design studio.',
+    challenge:'A creative studio with a generic template site.',
+    solution:'A custom, richly animated build that showcased their craft.',
+    result:'A site that became their strongest sales asset.'},
+  {id:21,title:'Cobalt Cloud',client:'Cobalt Systems',cat:'Digital Marketing',year:'2024',tags:['SEO','Content'],
+    summary:'An organic content engine for a cloud infrastructure brand.',
+    challenge:'Strong product, near-zero organic visibility.',
+    solution:'A technical-SEO foundation and an editorial content program targeting buyer intent.',
+    result:'Organic traffic up 5x over eight months.'}
+];
+const PF_CATS = ['All','Digital Marketing','Web Development','Graphic Design','Branding','Mobile App Development'];
+
+/* ============================================================
+   BLOG
+   ============================================================ */
+const BLOG = [
+  {id:1,cat:'SEO',title:'The SEO foundations most brands skip',date:'Jan 2026',read:'6 min',author:'Kamrunnaha Poly',
+    excerpt:'Before backlinks and content calendars, there are technical foundations that quietly decide whether you rank at all.',
+    body:[
+      ['p','Most SEO advice online jumps straight to content and links. But in nearly every audit we run, the biggest wins are hiding in the foundations — the parts of a site that never make it into a blog post because they are not glamorous.'],
+      ['h2','Start with crawlability'],
+      ['p','If search engines cannot efficiently crawl and index your pages, nothing else matters. We routinely find important pages blocked by stray rules, orphaned with no internal links, or duplicated across parameters. Fixing these often produces ranking gains before a single new word is written.'],
+      ['h2','Core Web Vitals are a ranking reality'],
+      ['p','Speed and stability are not just nice to have. A slow, jumpy page loses both rankings and conversions. We treat performance as a feature with a fixed budget, not a cleanup task at the end of a project.'],
+      ['blockquote','Good SEO is mostly removing friction — for crawlers and for humans alike.'],
+      ['h2','Structure your content around intent'],
+      ['p','Keywords are a means, not the goal. The real question is what a searcher is trying to accomplish, and whether your page is the best possible answer. Map topics to intent and buyer stage, and the rankings that follow tend to convert.'],
+      ['p','Get these foundations right and everything else you do compounds on top of them.']
+    ]},
+  {id:2,cat:'Web Development',title:'Why we build for speed before beauty',date:'Dec 2025',read:'5 min',author:'Techtonicstack Team',
+    excerpt:'A gorgeous site that loads in six seconds is a slow site with good taste. Here is how we sequence a build.',
+    body:[
+      ['p','It is tempting to chase visual polish first. But performance is not something you sprinkle on at the end — it is a set of decisions made from the first commit.'],
+      ['h2','Performance is a design constraint'],
+      ['p','We set a performance budget before design begins. That budget shapes image strategy, font loading, animation choices and third-party scripts. Design and speed are not in tension when speed is part of the brief.'],
+      ['h2','The order that works'],
+      ['ul',['Establish the performance budget and metrics','Build a fast, semantic structure','Layer in design and motion within budget','Measure, then optimize the last mile']],
+      ['p','The result is a site that feels premium and loads instantly — which, not coincidentally, is exactly what both users and search engines reward.']
+    ]},
+  {id:3,cat:'Branding',title:'A brand is a promise you keep consistently',date:'Dec 2025',read:'4 min',author:'Techtonicstack Team',
+    excerpt:'Logos get the attention, but consistency is what actually builds recognition and trust over time.',
+    body:[
+      ['p','New founders often think branding is picking a logo. It is really about making a consistent promise across every touchpoint, so that people slowly learn what to expect from you.'],
+      ['h2','Consistency beats cleverness'],
+      ['p','A memorable brand is rarely the cleverest one. It is the one that shows up the same way, everywhere, for long enough that people start to recognize it without reading the name.'],
+      ['blockquote','Recognition is repetition. A style guide is how you make repetition possible at scale.'],
+      ['p','That is why every identity we build ships with a system — rules that let anyone apply the brand correctly, long after the launch buzz fades.']
+    ]},
+  {id:4,cat:'Digital Marketing',title:'Stop optimizing for clicks, optimize for revenue',date:'Nov 2025',read:'5 min',author:'Kamrunnaha Poly',
+    excerpt:'Click-through rate feels like progress. But the only metric that pays the bills is revenue — and they often disagree.',
+    body:[
+      ['p','Vanity metrics are seductive because they move quickly and always seem to go up. Revenue moves slower and tells the truth.'],
+      ['h2','Tie every channel to money'],
+      ['p','The first thing we fix on most accounts is measurement. Without clean conversion tracking and attribution, teams optimize toward whatever is easiest to see — usually clicks — instead of what actually funds the business.'],
+      ['h2','A simple test'],
+      ['p','For any campaign, ask: if this metric doubled, would revenue meaningfully change? If the answer is no, it is a distraction. Ruthlessly cutting distractions is how small teams outperform bigger budgets.']
+    ]},
+  {id:5,cat:'Mobile',title:'The first ninety seconds decide app retention',date:'Nov 2025',read:'4 min',author:'Techtonicstack Team',
+    excerpt:'Most users decide whether to keep an app before they ever reach its best feature. Onboarding is the product.',
+    body:[
+      ['p','You can build an incredible app and still lose most of your users in the first session. Retention is won or lost in onboarding, long before anyone discovers your standout feature.'],
+      ['h2','Show value fast'],
+      ['p','The best onboarding gets a user to a small, real win as quickly as possible. Every screen between install and that first win is a place to lose people.'],
+      ['blockquote','Treat onboarding as the most important screen in your product, because it is.'],
+      ['p','Design the first ninety seconds with the same care as the core feature, and everything downstream improves.']
+    ]},
+  {id:6,cat:'Design',title:'Good design is invisible until it is missing',date:'Oct 2025',read:'4 min',author:'Techtonicstack Team',
+    excerpt:'When design works, people notice the message. When it fails, they only notice the design. That is the whole job.',
+    body:[
+      ['p','The best graphic design does not announce itself. It clears a path for the message and then gets out of the way.'],
+      ['h2','Clarity over decoration'],
+      ['p','Every element should earn its place by making the content easier to understand. Decoration that does not serve the message is just noise competing for attention.'],
+      ['p','That principle — clarity first — is why our design work looks calm and intentional, even when the underlying system doing the work is anything but simple.']
+    ]}
+];
+
+console.log('data ready:', Object.keys(NODES).length, 'nodes,', PORTFOLIO.length, 'projects,', BLOG.length, 'posts');
+
+/* ---------- testimonials, clients, faqs ---------- */
+const TESTIMONIALS = [
+  {q:"Techtonicstack rebuilt our SEO from the ground up. Six months in, organic is our biggest channel — and it keeps growing.",n:"Sarah Lin",r:"CMO, Northwind Analytics"},
+  {q:"They think like owners, not vendors. Every decision was tied back to revenue, and it showed in the results.",n:"David Okafor",r:"Founder, Vertex Studios"},
+  {q:"The brand they built finally matches the quality of our product. Our whole team applies it consistently now.",n:"Amara Patel",r:"CEO, Ember Roasters"},
+  {q:"Fastest, cleanest build we've ever shipped. Load times dropped and conversions jumped in the same month.",n:"Marcus Reid",r:"Head of Growth, Bloom & Co."}
+];
+const CLIENTS = ['Aurora','Northwind','Bloom & Co.','Vertex','Meridian','Kite','Saffron','Pulse','Nova','Atlas','Ember','Lumen'];
+const FAQS_GENERAL = [
+  ["How do we get started?","Start a project through our contact form or email. We'll reply within one business day to book a discovery call, understand your goals, and scope the work."],
+  ["Do you work with clients outside Bangladesh?","Yes. We're based in Dhaka but work async with clients across 12+ countries. Clear reporting and dashboards keep timezones from being a blocker."],
+  ["Do you offer retainers or one-off projects?","Both. Some services (SEO, paid media, social) work best as ongoing retainers; others (branding, a website build) are project-based. We'll recommend what fits."],
+  ["Who will actually work on my account?","Specialists, not juniors. Every engagement is led by senior talent, with our founder Kamrunnaha Poly overseeing strategy across accounts."],
+  ["How do you measure success?","Against outcomes that matter to your business — revenue, qualified leads, rankings, retention — not vanity metrics. You get transparent reporting throughout."]
+];
+console.log('extra data ready:', TESTIMONIALS.length, 'testimonials,', CLIENTS.length, 'clients');
+
+/* ============================================================
+   SHELL
+   ============================================================ */
+function renderNav(){
+  const megaItems = TOP_SERVICES.map(s=>{
+    const n = NODES[s];
+    return `<a class="mega-item" href="#/service/${s}" data-cursor>
+      <span class="mega-num">${n.num}</span>
+      <span><h5>${n.title}</h5><p>${n.tagline}</p></span>
+    </a>`;
+  }).join('');
+  document.getElementById('desktopNav').innerHTML = `
+    <a class="nav-link" href="#/" data-route="/">Home</a>
+    <a class="nav-link" href="#/about" data-route="/about">About</a>
+    <div class="nav-item">
+      <a class="nav-link" href="#/services" data-route="/services">Services <span class="nav-caret">▾</span></a>
+      <div class="mega">
+        <div class="mega-head"><span class="eyebrow">What we do</span><a href="#/services" style="font-family:var(--font-mono);font-size:.72rem;color:var(--accent)">All services →</a></div>
+        ${megaItems}
+      </div>
+    </div>
+    <a class="nav-link" href="#/portfolio" data-route="/portfolio">Portfolio</a>
+    <a class="nav-link" href="#/blog" data-route="/blog">Blog</a>
+    <a class="nav-link" href="#/location" data-route="/location">Location</a>
+    <a class="nav-link" href="#/contact" data-route="/contact">Contact</a>`;
+}
+function renderMobile(){
+  const subs = TOP_SERVICES.map(s=>`<a href="#/service/${s}">${NODES[s].num} · ${NODES[s].title}</a>`).join('');
+  document.getElementById('mobileMenu').innerHTML = `
+    <a class="m-link" href="#/">Home</a>
+    <a class="m-link" href="#/about">About us</a>
+    <div class="m-acc" id="mAcc">
+      <button class="m-link" id="mAccBtn">Services <span class="nav-caret">▾</span></button>
+      <div class="m-acc-body"><div class="m-sub"><a href="#/services" style="color:var(--accent)">All services →</a>${subs}</div></div>
+    </div>
+    <a class="m-link" href="#/portfolio">Portfolio</a>
+    <a class="m-link" href="#/blog">Blog</a>
+    <a class="m-link" href="#/location">Location</a>
+    <a class="m-link" href="#/contact">Contact</a>
+    <a class="btn btn-seam" href="#/contact" style="margin-top:24px;justify-content:center">Start a project ↗</a>`;
+  const acc = document.getElementById('mAcc');
+  document.getElementById('mAccBtn').addEventListener('click',()=>acc.classList.toggle('open'));
+}
+
+/* professional footer */
+function renderFooter(){
+  const svcLinks = TOP_SERVICES.map(s=>`<a href="#/service/${s}">${NODES[s].title}</a>`).join('');
+  const subLinks = ['seo','web-development','graphic-design','branding','custom-mobile-app'].map(s=>`<a href="#/service/${s}">${NODES[s].title}</a>`).join('');
+  document.getElementById('footer').innerHTML = `
+    <div class="wrap">
+      <div class="footer-cta">
+        <div>
+          <span class="eyebrow">Let's build something durable</span>
+          <h2 style="margin:16px 0 10px">Ready to shift the ground under your growth?</h2>
+          <p style="color:var(--muted);max-width:46ch">Tell us where you want to be. We'll map the layers to get you there — usually with a reply inside one business day.</p>
+        </div>
+        <div class="footer-actions">
+          <a href="#/contact" class="btn btn-seam" data-cursor>Start a project <span class="arrow">↗</span></a>
+          <div class="nl-block">
+            <div class="nl-cap">GET UPDATES · NO SPAM</div>
+            <form class="newsletter" id="nlForm" novalidate>
+              <input type="email" placeholder="you@company.com" aria-label="Email">
+              <button class="btn btn-ghost" type="submit" data-cursor>Subscribe</button>
+            </form>
+            <span id="nlMsg" style="font-size:.8rem;color:var(--accent);display:none;margin-top:8px">Thanks — you're on the list ✦</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a href="#/" class="brand"><span class="mark"><span></span><span></span></span><span>Techtonicstack<small>Digital Agency</small></span></a>
+          <p>We engineer seismic digital growth — layer by layer. SEO, marketing, web, design, branding and mobile, built to compound.</p>
+          <div class="social">
+            <a href="#/contact" data-cursor title="Instagram">IG</a>
+            <a href="#/contact" data-cursor title="LinkedIn">IN</a>
+            <a href="#/contact" data-cursor title="X">X</a>
+            <a href="#/contact" data-cursor title="Behance">BE</a>
+            <a href="#/contact" data-cursor title="Dribbble">DR</a>
+          </div>
+          <div class="badge-row">
+            <span class="badge">SEO SPECIALISTS</span><span class="badge">EST. DHAKA</span><span class="badge">12+ COUNTRIES</span>
+          </div>
+        </div>
+        <div><h5>Services</h5>${svcLinks}</div>
+        <div><h5>Specialisms</h5>${subLinks}</div>
+        <div><h5>Company</h5>
+          <a href="#/about">About us</a><a href="#/portfolio">Portfolio</a><a href="#/blog">Blog</a><a href="#/location">Location</a><a href="#/contact">Contact</a></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© ${new Date().getFullYear()} Techtonicstack Agency · Dhaka, Bangladesh</span>
+        <span>Founded &amp; led by Kamrunnaha Poly · SEO Specialist</span>
+        <span>Privacy · Terms</span>
+      </div>
+      <div class="footer-big">TECHTONIC</div>
+    </div>`;
+  const nl = document.getElementById('nlForm');
+  if(nl) nl.addEventListener('submit',e=>{e.preventDefault();const m=document.getElementById('nlMsg');if(m){m.style.display='block';nl.reset();}});
+}
+
+/* ============================================================
+   SHARED BLOCKS
+   ============================================================ */
+function ctaBand(){
+  return `<section class="section"><div class="wrap"><div class="cta-band reveal">
+    <span class="eyebrow" style="justify-content:center">Let's build</span>
+    <h2 class="h-lg" style="margin:18px auto 14px;max-width:20ch">Ready to shift the ground under your growth?</h2>
+    <p class="lead" style="margin:0 auto 30px">Tell us where you want to be. We'll map the layers to get you there.</p>
+    <a href="#/contact" class="btn btn-seam" data-cursor>Start a project <span class="arrow">↗</span></a>
+  </div></div></section>`;
+}
+function serviceListRows(){
+  return TOP_SERVICES.map(s=>{
+    const n = NODES[s];
+    const tags = n.children.map(c=>`<span class="chip">${NODES[c].title}</span>`).join('');
+    return `<a class="svc-row" href="#/service/${s}" data-cursor>
+      <span class="svc-num">${n.num}</span>
+      <span><span class="svc-name">${n.title}</span><span class="svc-desc">${n.tagline}</span><span class="svc-tags">${tags}</span></span>
+      <span class="svc-go">↗</span>
+    </a>`;
+  }).join('');
+}
+function pfCard(p){
+  return `<a class="pf-card" href="#/portfolio/${p.id}" data-cursor data-reveal>
+    <div class="pf-thumb"><img loading="lazy" src="${IMG(p.title+p.id, 800, 600)}" alt="${p.title}" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="pf-go">↗</div>
+    <div class="pf-meta"><div class="cat">${p.cat}</div><h4>${p.title}</h4><div class="cl">${p.client} · ${p.year}</div></div>
+  </a>`;
+}
+function testimonialsBlock(){
+  const cards = TESTIMONIALS.map((t,i)=>`<div class="card reveal reveal-d${(i%4)+1}">
+    <div class="k" style="font-size:1.6rem;color:var(--accent)">"</div>
+    <p style="font-size:1.05rem;color:var(--body);margin:8px 0 20px">${t.q}</p>
+    <div style="display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:16px">
+      <div style="width:42px;height:42px;border-radius:12px;background:var(--seam);flex:none"></div>
+      <div><b style="font-family:var(--font-display)">${t.n}</b><div style="color:var(--muted);font-size:.82rem">${t.r}</div></div>
+    </div>
+  </div>`).join('');
+  return `<section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Client voices</span><h2 class="h-lg reveal" style="margin-top:16px">Trusted by teams that ship</h2></div></div>
+    <div class="grid g-2">${cards}</div>
+  </div></section>`;
+}
+function clientsMarquee(){
+  const row = CLIENTS.map(c=>`<span>${c}</span>`).join('');
+  return `<div class="marquee"><div class="marquee-track">${row}${row}</div></div>`;
+}
+function faqBlock(list, heading){
+  const items = (list||FAQS_GENERAL).map(f=>`<div class="faq-item" data-faq><h4>${f[0]}<span class="fa-ic">+</span></h4><div class="fa-body"><p style="margin-top:6px">${f[1]}</p></div></div>`).join('');
+  return `<section class="section"><div class="wrap" style="max-width:860px">
+    <div class="sec-head"><div><span class="eyebrow reveal">FAQ</span><h2 class="h-lg reveal" style="margin-top:16px">${heading||'Questions, answered'}</h2></div></div>
+    <div class="reveal">${items}</div>
+  </div></section>`;
+}
+function processStrata(steps){
+  return `<div class="strata reveal">${steps.map((r,i)=>`<div class="strata-row"><span class="idx">${String(i+1).padStart(2,'0')}</span><div><h4>${r[0]}</h4><p>${r[1]}</p></div></div>`).join('')}</div>`;
+}
+
+/* ============================================================
+   PAGE: HOME  (enlarged, no hero marquee)
+   ============================================================ */
+function pageHome(){
+  const pfFeat = PORTFOLIO.slice(0,6).map(p=>pfCard(p)).join('');
+  const blogFeat = BLOG.slice(0,3).map(b=>blogCard(b)).join('');
+  const clientsRow = CLIENTS.slice(0,8).map(c=>`<span class="pill">${c}</span>`).join('');
+  return `
+  <section class="hero">
+    <div class="hero-orb" aria-hidden="true" style="position:absolute;right:-6%;top:20%;width:520px;height:520px;border-radius:50%;background:var(--seam);filter:blur(90px);opacity:.28;z-index:0"></div>
+    <div class="wrap hero-inner">
+      <span class="eyebrow" data-hero>Techtonicstack — Digital Agency</span>
+      <h1 style="margin:20px 0" data-split>Growth, engineered in layers.</h1>
+      <p class="lead" data-hero style="margin:8px 0 0;max-width:56ch">A full-stack digital agency turning attention into revenue — SEO, marketing, web, design, branding &amp; apps, stacked into one compounding system.</p>
+      <div class="hero-cta" data-hero>
+        <a href="#/contact" class="btn btn-seam" data-cursor>Start a project <span class="arrow">↗</span></a>
+        <a href="#/portfolio" class="btn btn-ghost" data-cursor>See our work</a>
+      </div>
+      <div class="pill-row" data-hero style="margin-top:34px">${clientsRow}</div>
+    </div>
+    <div class="hero-scroll"><span class="dot"></span>Scroll to explore</div>
+  </section>
+
+  <section class="section-tight"><div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><div class="n" data-count="150">0</div><div class="l">Projects shipped</div></div>
+      <div class="stat"><div class="n" data-count="98">0</div><div class="l">% client retention</div></div>
+      <div class="stat"><div class="n" data-count="12">0</div><div class="l">Countries served</div></div>
+      <div class="stat"><div class="n" data-count="7">0</div><div class="l">Years of craft</div></div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow reveal">What we do</span><h2 class="h-lg reveal" style="margin-top:16px">Five layers of digital growth</h2></div>
+      <a href="#/services" class="btn btn-ghost reveal" data-cursor>All services ↗</a>
+    </div>
+    <div class="svc-list reveal">${serviceListRows()}</div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="two-col" style="align-items:center">
+      <div class="media reveal" data-parallax-wrap style="aspect-ratio:4/3"><img data-parallax loading="lazy" src="${IMG('agency-team',1000,800)}" alt="Our studio"><span class="media-tag">Inside the studio</span></div>
+      <div>
+        <span class="eyebrow reveal">Why Techtonicstack</span>
+        <h2 class="h-lg reveal" style="margin:16px 0 20px">Built like tectonic plates — slow to move, impossible to stop.</h2>
+        <p class="lead reveal" style="margin-bottom:26px">We don't chase trends. We build growth engines that keep working long after the launch, one solid layer at a time.</p>
+        <div class="grid g-3" style="gap:14px">
+          ${[['Strategy','◈'],['Craft','◇'],['Compounding','◆']].map((c,i)=>`<div class="reveal reveal-d${i+1}"><div class="grad-text" style="font-size:1.6rem">${c[1]}</div><b style="font-family:var(--font-display);display:block;margin-top:6px">${c[0]}</b></div>`).join('')}
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">How we work</span><h2 class="h-lg reveal" style="margin-top:16px">The four layers</h2></div></div>
+    ${processStrata([
+      ['Map','We audit where you are and model where the value is. No work begins without a clear picture of the terrain.'],
+      ['Build','Strategy becomes tangible — sites, campaigns, brands, apps — crafted to a studio standard.'],
+      ['Measure','Everything is tracked against outcomes that matter. If it doesn\u2019t move the business, we cut it.'],
+      ['Compound','We refine relentlessly, so each layer makes the next one stronger.']
+    ])}
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow reveal">Selected work</span><h2 class="h-lg reveal" style="margin-top:16px">Recent projects</h2></div>
+      <a href="#/portfolio" class="btn btn-ghost reveal" data-cursor>View all ↗</a>
+    </div>
+    <div class="pf-grid">${pfFeat}</div>
+  </div></section>
+
+  ${testimonialsBlock()}
+
+  <section class="section"><div class="wrap">
+    <div class="two-col" style="align-items:center">
+      <div>
+        <span class="eyebrow reveal">The founder</span>
+        <h2 class="h-lg reveal" style="margin:16px 0 20px">Search-first thinking, applied to everything.</h2>
+        <p class="lead reveal">Techtonicstack is led by <b style="color:var(--text)">Kamrunnaha Poly</b>, an SEO specialist who believes growth should be measurable, durable and built on solid foundations. That search-first, data-first mindset runs through every service we offer.</p>
+        <div class="reveal" style="margin-top:26px"><a href="#/about" class="btn btn-ghost" data-cursor>More about us ↗</a></div>
+      </div>
+      <div class="founder reveal">
+        <div class="avatar">KP</div>
+        <h3 style="font-size:1.5rem;margin-bottom:4px">Kamrunnaha Poly</h3>
+        <p style="color:var(--accent);font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;margin-bottom:16px">FOUNDER · SEO SPECIALIST</p>
+        <p style="color:var(--muted)">"We don't chase trends. We build growth engines that keep working long after the launch — one solid layer at a time."</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow reveal">From the blog</span><h2 class="h-lg reveal" style="margin-top:16px">Field notes on growth</h2></div>
+      <a href="#/blog" class="btn btn-ghost reveal" data-cursor>Read the blog ↗</a>
+    </div>
+    <div class="blog-grid">${blogFeat}</div>
+  </div></section>
+
+  ${faqBlock()}
+  ${ctaBand()}`;
+}
+
+function blogCard(b){
+  return `<a class="blog-card" href="#/blog/${b.id}" data-cursor data-reveal>
+    <div class="blog-thumb media"><img loading="lazy" src="${IMG('blog'+b.id+b.cat,800,500)}" alt="${b.title}" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="cat">${b.cat}</div>
+    <h3>${b.title}</h3>
+    <p style="color:var(--muted);font-size:.92rem">${b.excerpt}</p>
+    <div class="meta"><span>${b.date}</span><span>${b.read} read</span></div>
+  </a>`;
+}
+
+/* ============================================================
+   PAGE: ABOUT (enlarged)
+   ============================================================ */
+function pageAbout(){
+  const team = [
+    ['Kamrunnaha Poly','Founder · SEO Specialist',FACES.founder,'kp'],
+    ['Growth Team','Paid Media & Analytics',FACES.w1,'gt'],
+    ['Studio Team','Design & Branding',FACES.m1,'st'],
+    ['Build Team','Web & Mobile Engineering',FACES.m2,'bt']
+  ];
+  const teamCards = team.map((t,i)=>`<div class="team-card reveal reveal-d${(i%4)+1}">
+    <div class="media" data-parallax-wrap style="aspect-ratio:1;border-radius:16px;margin-bottom:16px">
+      <img data-parallax loading="lazy" src="${uImg(t[2],600,600)}" onerror="this.onerror=null;this.src='${IMG('team'+t[3],600,600)}'" alt="${t[0]}">
+    </div>
+    <h4 style="font-size:1.15rem">${t[0]}</h4>
+    <p style="color:var(--accent);font-family:var(--font-mono);font-size:.72rem;letter-spacing:.06em;margin-top:4px">${t[1]}</p>
+  </div>`).join('');
+  const values = [
+    ['Foundations first','We fix what\u2019s underneath before chasing what\u2019s visible. Durable growth beats quick spikes.'],
+    ['Measure everything','If we can\u2019t tie it to an outcome, we question whether it belongs in the plan at all.'],
+    ['Senior craft','Specialists on every account. We ship nothing we wouldn\u2019t put our own name on.'],
+    ['Radical clarity','Plain-language updates and honest reporting. You always know exactly where things stand.'],
+    ['Compounding wins','We build systems that get stronger over time, not campaigns that reset each month.'],
+    ['Partner, not vendor','We think like owners of your growth, because the best work comes from shared stakes.']
+  ];
+  const valueCards = values.map((v,i)=>`<div class="card reveal reveal-d${(i%3)+1}"><div class="k" style="font-size:1.2rem;color:var(--accent)">0${i+1}</div><h3>${v[0]}</h3><p>${v[1]}</p></div>`).join('');
+  const timeline = [
+    ['2019','The beginning','Kamrunnaha Poly starts freelancing as an SEO specialist, obsessed with durable, measurable growth.'],
+    ['2021','A team forms','Demand outgrows one person. Specialists in design, ads and engineering join the mission.'],
+    ['2023','Techtonicstack','The agency is formalised — five connected service lines under one roof.'],
+    ['Today','Compounding','150+ projects shipped for clients across 12+ countries, and growing.']
+  ];
+  return `
+  <section class="detail-hero"><div class="wrap">
+    <span class="eyebrow" data-hero>About Techtonicstack</span>
+    <div class="about-hero" style="margin-top:22px">
+      <div>
+        <h1 data-split>We move slow, then all at once.</h1>
+        <p class="lead" data-hero style="margin-top:24px">Techtonicstack is a full-stack digital agency. We combine search, marketing, design, branding and engineering into growth systems that compound — the way tectonic pressure builds quietly, then reshapes everything.</p>
+        <div class="pill-row" data-hero style="margin-top:26px"><span class="pill">SEO-led</span><span class="pill">Full-stack</span><span class="pill">Dhaka, BD</span><span class="pill">12+ countries</span></div>
+      </div>
+      <div class="founder reveal">
+        <div class="avatar">KP</div>
+        <h3 style="font-size:1.4rem;margin-bottom:4px">Kamrunnaha Poly</h3>
+        <p style="color:var(--accent);font-family:var(--font-mono);font-size:.76rem;letter-spacing:.08em;margin-bottom:14px">FOUNDER · SEO SPECIALIST</p>
+        <p style="color:var(--muted)">"I started Techtonicstack because I was tired of marketing that looked busy but built nothing lasting. We do the opposite."</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section-tight"><div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><div class="n" data-count="150">0</div><div class="l">Projects delivered</div></div>
+      <div class="stat"><div class="n" data-count="7">0</div><div class="l">Years of experience</div></div>
+      <div class="stat"><div class="n" data-count="98">0</div><div class="l">% retention rate</div></div>
+      <div class="stat"><div class="n" data-count="30">0</div><div class="l">Team & specialists</div></div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="two-col" style="align-items:center">
+      <div>
+        <span class="eyebrow reveal">About me</span>
+        <h2 class="h-lg reveal" style="margin:16px 0 20px">Kamrunnaha Poly</h2>
+        <div class="reveal">
+          <p class="lead" style="margin-bottom:18px">I'm an SEO specialist and the founder of Techtonicstack. My work has always started from one question: not "how do we get attention?" but "how do we build something that keeps earning it?"</p>
+          <p style="color:var(--muted);margin-bottom:16px">That search-first discipline — measure everything, fix the foundations, let good work compound — is the thread that runs through this whole agency. Whether we're ranking a site, running ads, designing a brand or shipping an app, the principle is the same: durable growth over quick wins.</p>
+          <p style="color:var(--muted)">I built the team around people who share that belief, so that no matter which service you work with, you get the same standard of care — senior, thoughtful and accountable to real outcomes.</p>
+        </div>
+      </div>
+      <div class="media portrait reveal" data-parallax-wrap>
+        <img data-parallax loading="lazy" src="${uImg(FACES.founder,800,1000)}" onerror="this.onerror=null;this.src='${IMG('founder-kp',800,1000)}'" alt="Kamrunnaha Poly">
+        <span class="media-tag">Founder · Kamrunnaha Poly</span>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">About my team</span><h2 class="h-lg reveal" style="margin-top:16px">Specialists, not generalists</h2></div></div>
+    <div class="team-grid">${teamCards}</div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <span class="eyebrow reveal">What drives us</span>
+    <div class="mv-grid reveal" style="margin-top:24px">
+      <div class="mv mission"><div class="ic grad-text">◈</div><h3>Our Mission</h3><p>To give ambitious brands a growth partner that builds foundations, not fireworks — engineering marketing, design and technology that keep paying off long after the project ends.</p></div>
+      <div class="mv vision"><div class="ic grad-text">◆</div><h3>Our Vision</h3><p>A world where great work wins — where small, sharp teams outperform bloated budgets because they build things that compound. We want Techtonicstack to be proof of it.</p></div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Our values</span><h2 class="h-lg reveal" style="margin-top:16px">Six beliefs behind the work</h2></div></div>
+    <div class="grid g-3">${valueCards}</div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Our story</span><h2 class="h-lg reveal" style="margin-top:16px">How we got here</h2></div></div>
+    <div class="strata reveal">
+      ${timeline.map(t=>`<div class="strata-row"><span class="idx">${t[0]}</span><div><h4>${t[1]}</h4><p>${t[2]}</p></div></div>`).join('')}
+    </div>
+  </div></section>
+
+  ${faqBlock(FAQS_GENERAL,'Working with us')}
+  ${ctaBand()}`;
+}
+
+/* ============================================================
+   PAGE: SERVICES OVERVIEW (enlarged)
+   ============================================================ */
+function pageServices(){
+  return `
+  <section class="detail-hero"><div class="wrap">
+    <span class="eyebrow" data-hero>Services</span>
+    <h1 data-split style="margin:20px 0">Everything you need, under one roof.</h1>
+    <p class="lead" data-hero>Five connected service lines. Explore each one — every service opens into its own specialisms, each with a dedicated page and a design of its own.</p>
+  </div></section>
+
+  <section class="section-tight"><div class="wrap">
+    <div class="svc-list reveal">${serviceListRows()}</div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Showreel</span><h2 class="h-lg reveal" style="margin-top:16px">See how we work</h2></div><a href="#/portfolio" class="btn btn-ghost reveal" data-cursor>View portfolio ↗</a></div>
+    <div class="reel" id="reel">
+      <video autoplay muted loop playsinline preload="metadata" poster="${IMG('reel-poster',1600,900)}">
+        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" type="video/mp4">
+      </video>
+      <span class="reel-tag">● Showreel 2026</span>
+      <div class="reel-cap"><h3>Growth, engineered in layers</h3><p>A look inside the work we do for our clients.</p></div>
+    </div>
+    <div class="reel-stats">
+      <div class="metric"><div class="mn grad-text">150+</div><div class="ml">Projects shipped</div></div>
+      <div class="metric"><div class="mn grad-text">5</div><div class="ml">Service lines</div></div>
+      <div class="metric"><div class="mn grad-text">12+</div><div class="ml">Countries served</div></div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Why one partner</span><h2 class="h-lg reveal" style="margin-top:16px">Connected beats scattered</h2></div></div>
+    <div class="grid g-3">
+      ${[['Connected, not siloed','Your SEO, ads, design and build teams share one strategy and one set of goals.'],
+         ['Transparent reporting','Clear dashboards and plain-language updates. You always know what\u2019s working.'],
+         ['Senior attention','Specialists on your account, not juniors learning on your budget.'],
+         ['One point of contact','No handoffs between agencies. One team owns the outcome end to end.'],
+         ['Faster compounding','Insights from one channel feed the others, so results build on each other.'],
+         ['Flexible engagement','Retainer or project, scale services up and down as you grow.']]
+        .map((c,i)=>`<div class="card reveal reveal-d${(i%3)+1}"><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join('')}
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Engagement</span><h2 class="h-lg reveal" style="margin-top:16px">How a project runs</h2></div></div>
+    ${processStrata([
+      ['Discovery call','We learn your goals, constraints and what success looks like — then scope the work honestly.'],
+      ['Proposal & plan','A clear scope, timeline and price. No surprises, no padded retainers.'],
+      ['Build & launch','We execute to a studio standard, keeping you looped in with regular updates.'],
+      ['Measure & grow','We track outcomes, report transparently and compound the wins over time.']
+    ])}
+  </div></section>
+
+  ${clientsMarquee()}
+  ${faqBlock()}
+  ${ctaBand()}`;
+}
+
+/* ============================================================
+   DISTINCT SERVICE-PAGE LAYOUTS (unique per top service)
+   ============================================================ */
+function variant_digital(){
+  return `
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">The growth funnel</span><h2 class="h-lg reveal" style="margin-top:16px">From stranger to customer</h2></div></div>
+    <div class="two-col" style="align-items:center">
+      <div class="funnel reveal">
+        ${[['Reach','Awareness'],['Click','Traffic'],['Engage','Interest'],['Convert','Leads'],['Retain','Revenue']].map(f=>`<div class="funnel-step"><span class="fl">${f[0]}</span><span class="fv">${f[1]}</span></div>`).join('')}
+      </div>
+      <div>
+        <p class="lead reveal" style="margin-bottom:20px">Every channel we run is a stage in one connected funnel. We don't optimise clicks in isolation — we optimise the whole journey from first impression to repeat revenue.</p>
+        <div class="metric-grid reveal">
+          <div class="metric"><div class="mn grad-text">3.2x</div><div class="ml">Avg. ROAS</div></div>
+          <div class="metric"><div class="mn grad-text">-41%</div><div class="ml">Cost per lead</div></div>
+          <div class="metric"><div class="mn grad-text">5x</div><div class="ml">Organic traffic</div></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Channels</span><h2 class="h-md reveal" style="margin-top:14px">Where we drive growth</h2></div></div>
+    <div class="grid g-3">
+      ${['SEO','Google Ads','Meta Ads','LinkedIn','Instagram','Analytics'].map((c,i)=>`<div class="card reveal reveal-d${(i%3)+1}"><div class="k">CHANNEL</div><h3>${c}</h3><p>Strategy, execution and reporting, tuned to revenue.</p></div>`).join('')}
+    </div>
+  </div></section>`;
+}
+function variant_web(){
+  return `
+  <section class="section"><div class="wrap">
+    <div class="two-col" style="align-items:center">
+      <div>
+        <span class="eyebrow reveal">Built right</span>
+        <h2 class="h-lg reveal" style="margin:16px 0 18px">Clean code, fast pages</h2>
+        <p class="lead reveal" style="margin-bottom:24px">We build on modern, maintainable foundations — semantic markup, optimised assets and performance budgets treated as hard requirements.</p>
+        <div class="reveal">
+          <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:.8rem;color:var(--muted)"><span>Performance score</span><span>98 / 100</span></div>
+          <div class="perf-bar"><i style="width:98%"></i></div>
+          <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:.8rem;color:var(--muted);margin-top:16px"><span>Accessibility</span><span>100 / 100</span></div>
+          <div class="perf-bar"><i style="width:100%"></i></div>
+          <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:.8rem;color:var(--muted);margin-top:16px"><span>SEO</span><span>100 / 100</span></div>
+          <div class="perf-bar"><i style="width:100%"></i></div>
+        </div>
+      </div>
+      <div class="window reveal">
+        <div class="window-bar"><i></i><i></i><i></i><span class="url">yoursite.com</span></div>
+        <pre class="code"><span class="cm">// engineered for speed + SEO</span>
+<span class="kw">export default function</span> <span class="fn">Home</span>() {
+  <span class="kw">return</span> (
+    &lt;<span class="fn">Layout</span> seo={<span class="st">"optimized"</span>}&gt;
+      &lt;<span class="fn">Hero</span> perf={<span class="st">"98/100"</span>} /&gt;
+      &lt;<span class="fn">Content</span> render={<span class="st">"SSR"</span>} /&gt;
+    &lt;/<span class="fn">Layout</span>&gt;
+  )
+}</pre>
+      </div>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">The stack</span><h2 class="h-md reveal" style="margin-top:14px">Tools we build with</h2></div></div>
+    <div class="stack-grid reveal">
+      ${['Next.js','React','WordPress','Shopify','Webflow','Node','Tailwind','Headless CMS'].map(t=>`<div class="stack-item">${t}</div>`).join('')}
+    </div>
+  </div></section>`;
+}
+function variant_graphic(){
+  const shots = [1,2,3,4,5,6,7,8,9].map(i=>`<div class="media reveal"><img loading="lazy" src="${IMG('design-work'+i,600,700)}" alt="Design sample"></div>`).join('');
+  return `
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Selected visuals</span><h2 class="h-lg reveal" style="margin-top:16px">A gallery of recent work</h2></div><a href="#/portfolio" class="btn btn-ghost reveal" data-cursor>Full portfolio ↗</a></div>
+    <div class="masonry">${shots}</div>
+  </div></section>`;
+}
+function variant_branding(){
+  const swatches = [['#6d5dfc','Primary'],['#8e7dff','Secondary'],['#22c7df','Accent'],['#141334','Ink'],['#F6F7FB','Paper']]
+    .map(s=>`<div class="swatch" style="background:${s[0]};${s[0]==='#F6F7FB'?'color:#141334':''}">${s[1]}<br>${s[0]}</div>`).join('');
+  const logos = ['Aa','◈','TS','◆'].map(l=>`<div class="logo-cell grad-text">${l}</div>`).join('');
+  return `
+  <section class="section"><div class="wrap">
+    <div class="band reveal" style="text-align:center;padding:70px 40px">
+      <span class="eyebrow" style="justify-content:center">Identity systems</span>
+      <div class="brand-hero-type grad-text" style="margin:20px 0">BE<br>UNMISTAKABLE</div>
+      <p class="lead" style="margin:0 auto;max-width:50ch">We craft brands with a point of view — a look and voice that could only be yours, documented so it stays consistent everywhere.</p>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="two-col">
+      <div>
+        <span class="eyebrow reveal">Colour</span>
+        <h2 class="h-md reveal" style="margin:14px 0 20px">A palette with intent</h2>
+        <div class="swatches reveal">${swatches}</div>
+      </div>
+      <div>
+        <span class="eyebrow reveal">Marks</span>
+        <h2 class="h-md reveal" style="margin:14px 0 20px">Logos that scale</h2>
+        <div class="logo-grid reveal">${logos}</div>
+      </div>
+    </div>
+  </div></section>`;
+}
+function variant_mobile(){
+  return `
+  <section class="section"><div class="wrap">
+    <div class="device-row">
+      <div class="device reveal"><div class="screen"><img loading="lazy" src="${IMG('app-screen',540,1140)}" alt="App screen"></div></div>
+      <div>
+        <span class="eyebrow reveal">Product, end to end</span>
+        <h2 class="h-lg reveal" style="margin:16px 0 22px">Apps people keep on their home screen</h2>
+        <ul class="feature-list reveal">
+          ${[['UX','Designed for retention','Flows and interfaces built so the first 90 seconds hook users.'],
+             ['DEV','Reliable engineering','Stable, tested, maintainable code that ships on time.'],
+             ['×2','Cross-platform','iOS and Android from one codebase — faster and cheaper to run.'],
+             ['GO','Launch & support','Store submission, releases and ongoing improvements handled.']]
+            .map(f=>`<li><span class="fi">${f[0]}</span><div><b>${f[1]}</b><p>${f[2]}</p></div></li>`).join('')}
+        </ul>
+      </div>
+    </div>
+  </div></section>`;
+}
+const SERVICE_VARIANTS = {
+  'digital-marketing':variant_digital,
+  'web-development':variant_web,
+  'graphic-design':variant_graphic,
+  'branding':variant_branding,
+  'mobile-app-development':variant_mobile
+};
+
+/* ============================================================
+   PAGE: NODE DETAIL (service / sub-service)
+   ============================================================ */
+function pageNode(slug){
+  const n = NODES[slug];
+  if(!n) return page404();
+  const trail = crumbTrail(slug);
+  const crumbs = ['<a href="#/">Home</a>','<span class="sep">/</span>','<a href="#/services">Services</a>']
+    .concat(trail.flatMap(s=>{
+      const last = s===slug;
+      const link = last?`<span style="color:var(--text)">${NODES[s].title}</span>`:`<a href="#/service/${s}">${NODES[s].title}</a>`;
+      return [`<span class="sep">/</span>`,link];
+    })).join('');
+  const deliverables = n.bullets.map((b,i)=>`<li><span class="n">${String(i+1).padStart(2,'0')}</span><div><b>${b[0]}</b><p>${b[1]}</p></div></li>`).join('');
+  const metaRows = Object.entries(n.meta||{}).map(([k,v])=>`<div class="row"><span>${k}</span><span>${v}</span></div>`).join('');
+  const isTop = n.parent===null;
+
+  let childBlock = '';
+  if(n.children && n.children.length){
+    const label = isTop ? 'Explore this service' : 'Specialisms in ' + n.title;
+    const cards = n.children.map(c=>{
+      const cn = NODES[c];
+      return `<a class="card card-link reveal" href="#/service/${c}" data-cursor>
+        <span class="go">↗</span><div class="k">${cn.kind}</div><h3>${cn.title}</h3><p>${cn.tagline}</p>
+      </a>`;
+    }).join('');
+    const cols = n.children.length>=3?'g-3':'g-2';
+    childBlock = `<section class="section"><div class="wrap">
+      <div class="sec-head"><div><span class="eyebrow reveal">${label}</span><h2 class="h-md reveal" style="margin-top:14px">Click any specialism to go deeper</h2></div></div>
+      <div class="grid ${cols}">${cards}</div>
+    </div></section>`;
+  }
+
+  const variantBlock = isTop && SERVICE_VARIANTS[slug] ? SERVICE_VARIANTS[slug]() : '';
+  const kindLabel = isTop ? `Service ${n.num}` : n.kind;
+
+  const nodeFaqs = [
+    ['What\u2019s the typical timeline?', `Most ${n.title.toLowerCase()} engagements run ${((n.meta&&(n.meta.Timeline))||'a few weeks')} depending on scope. We give you a firm timeline in the proposal.`],
+    ['How do we start?', 'Reach out through the contact form. We\u2019ll book a discovery call, understand your goals and send a clear scope and quote.'],
+    ['Is this a retainer or one-off?', isTop?'Depends on the specialism — some work best ongoing, others are project-based. We\u2019ll recommend the right fit.':'We\u2019ll recommend whichever structure gets you the best outcome for this specific need.'],
+    ['Will I get reporting?', 'Yes — transparent, plain-language reporting tied to the outcomes that matter to your business.']
+  ];
+
+  return `
+  <section class="detail-hero"><div class="wrap">
+    <div class="crumb">${crumbs}</div>
+    <span class="eyebrow" data-hero>${kindLabel}</span>
+    <h1 data-split style="margin:18px 0 22px">${n.title}</h1>
+    <p class="lead" data-hero style="max-width:48ch">${n.tagline}</p>
+  </div></section>
+
+  <section class="section-tight"><div class="wrap">
+    <div class="two-col">
+      <div>
+        <span class="eyebrow reveal">Overview</span>
+        <p class="lead reveal" style="margin:18px 0 40px;color:var(--body)">${n.intro}</p>
+        <span class="eyebrow reveal">What's included</span>
+        <ul class="deliverables reveal" style="margin-top:20px">${deliverables}</ul>
+      </div>
+      <div class="side-card reveal">
+        <h4>${n.title}</h4>
+        <p style="color:var(--muted);font-size:.88rem;margin-bottom:8px">Key details</p>
+        ${metaRows}
+        <a href="#/contact" class="btn btn-seam" style="width:100%;justify-content:center;margin-top:22px" data-cursor>Enquire ↗</a>
+        <a href="#/portfolio" class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:10px" data-cursor>See related work</a>
+      </div>
+    </div>
+  </div></section>
+
+  ${variantBlock}
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">How it works</span><h2 class="h-md reveal" style="margin-top:14px">Our process</h2></div></div>
+    ${processStrata([
+      ['Discover','We learn your goals and audit the starting point in detail.'],
+      ['Plan','A clear scope, timeline and approach — agreed before we build.'],
+      ['Execute','We deliver to a studio standard, keeping you looped in.'],
+      ['Optimise','We measure against real outcomes and refine over time.']
+    ])}
+  </div></section>
+
+  ${childBlock}
+  ${faqBlock(nodeFaqs, n.title + ' — questions')}
+  ${ctaBand()}`;
+}
+
+/* ============================================================
+   PAGE: PORTFOLIO (fixed, image-based, enlarged)
+   ============================================================ */
+function pagePortfolio(){
+  const filters = PF_CATS.map((c,i)=>`<button class="pf-filter ${i===0?'active':''}" data-filter="${c}">${c}</button>`).join('');
+  const cards = PORTFOLIO.map(p=>`<div class="pf-item" data-cat="${p.cat}">${pfCard(p)}</div>`).join('');
+  return `
+  <section class="detail-hero"><div class="wrap">
+    <span class="eyebrow" data-hero>Portfolio</span>
+    <h1 data-split style="margin:20px 0">Work that moved the ground.</h1>
+    <p class="lead" data-hero>${PORTFOLIO.length} projects across every service line. Filter by discipline, or open any project for the full story.</p>
+  </div></section>
+
+  <section class="section-tight"><div class="wrap">
+    <div class="stats reveal" style="margin-bottom:44px">
+      <div class="stat"><div class="n" data-count="150">0</div><div class="l">Projects shipped</div></div>
+      <div class="stat"><div class="n" data-count="21">0</div><div class="l">Case studies</div></div>
+      <div class="stat"><div class="n" data-count="12">0</div><div class="l">Countries</div></div>
+      <div class="stat"><div class="n" data-count="5">0</div><div class="l">Disciplines</div></div>
+    </div>
+    <div class="pf-filters reveal">${filters}</div>
+    <div class="pf-grid" id="pfGrid">${cards}</div>
+  </div></section>
+
+  ${clientsMarquee()}
+  ${ctaBand()}`;
+}
+
+function pagePortfolioDetail(id){
+  const p = PORTFOLIO.find(x=>x.id===Number(id));
+  if(!p) return page404();
+  const related = PORTFOLIO.filter(x=>x.cat===p.cat && x.id!==p.id).slice(0,3);
+  const relCards = related.length?`<section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">More ${p.cat}</span><h2 class="h-md reveal" style="margin-top:14px">Related projects</h2></div></div>
+    <div class="pf-grid">${related.map(r=>pfCard(r)).join('')}</div></div></section>`:'';
+  const tags = p.tags.map(t=>`<span class="chip">${t}</span>`).join('');
+  const svcSlug = TOP_SERVICES.find(s=>NODES[s].title===p.cat);
+  const gallery = [1,2,3].map(i=>`<div class="media reveal" style="aspect-ratio:4/3"><img loading="lazy" src="${IMG(p.title+'g'+i,700,540)}" alt="${p.title} detail"></div>`).join('');
+  return `
+  <section class="detail-hero"><div class="wrap">
+    <div class="crumb"><a href="#/">Home</a><span class="sep">/</span><a href="#/portfolio">Portfolio</a><span class="sep">/</span><span style="color:var(--text)">${p.title}</span></div>
+    <span class="eyebrow" data-hero>${p.cat} · ${p.year}</span>
+    <h1 data-split style="margin:18px 0 20px">${p.title}</h1>
+    <p class="lead" data-hero style="max-width:52ch">${p.summary}</p>
+    <div class="svc-tags" data-hero style="margin-top:20px">${tags}</div>
+  </div></section>
+
+  <section class="section-tight"><div class="wrap">
+    <div class="media reveal" data-parallax-wrap style="aspect-ratio:21/9;margin-bottom:50px"><img data-parallax loading="lazy" src="${IMG(p.title+'hero',1400,600)}" alt="${p.title}"></div>
+    <div class="two-col">
+      <div>
+        <span class="eyebrow reveal">The challenge</span>
+        <p class="reveal" style="font-size:1.1rem;color:var(--body);margin:16px 0 36px;line-height:1.8">${p.challenge}</p>
+        <span class="eyebrow reveal">Our approach</span>
+        <p class="reveal" style="font-size:1.1rem;color:var(--body);margin:16px 0 36px;line-height:1.8">${p.solution}</p>
+        <span class="eyebrow reveal">The result</span>
+        <blockquote class="reveal">${p.result}</blockquote>
+      </div>
+      <div class="side-card reveal">
+        <h4>Project details</h4>
+        <div class="row"><span>Client</span><span>${p.client}</span></div>
+        <div class="row"><span>Service</span><span>${p.cat}</span></div>
+        <div class="row"><span>Year</span><span>${p.year}</span></div>
+        <div class="row"><span>Scope</span><span>${p.tags.length} workstreams</span></div>
+        ${svcSlug?`<a href="#/service/${svcSlug}" class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:20px" data-cursor>Explore ${p.cat} ↗</a>`:''}
+        <a href="#/contact" class="btn btn-seam" style="width:100%;justify-content:center;margin-top:10px" data-cursor>Start a project ↗</a>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section-tight"><div class="wrap">
+    <span class="eyebrow reveal">Gallery</span>
+    <div class="grid g-3" style="margin-top:20px">${gallery}</div>
+  </div></section>
+
+  ${relCards}
+  ${ctaBand()}`;
+}
+
+/* ============================================================
+   PAGE: BLOG (images, featured, enlarged)
+   ============================================================ */
+function pageBlog(){
+  const feat = BLOG[0];
+  const rest = BLOG.slice(1).map(b=>blogCard(b)).join('');
+  return `
+  <section class="detail-hero"><div class="wrap">
+    <span class="eyebrow" data-hero>Blog</span>
+    <h1 data-split style="margin:20px 0">Field notes on durable growth.</h1>
+    <p class="lead" data-hero>Practical thinking on SEO, marketing, design and building things that last — from the Techtonicstack team.</p>
+  </div></section>
+
+  <section class="section-tight"><div class="wrap">
+    <a class="reveal" href="#/blog/${feat.id}" data-cursor style="display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow);margin-bottom:50px">
+      <div class="media" style="aspect-ratio:16/11;border-radius:0"><img loading="lazy" src="${IMG('blogfeat'+feat.id,1000,700)}" alt="${feat.title}"><span class="media-tag">Featured</span></div>
+      <div style="padding:20px 40px 20px 0">
+        <div class="cat" style="font-family:var(--font-mono);font-size:.7rem;color:var(--accent);letter-spacing:.1em;text-transform:uppercase">${feat.cat}</div>
+        <h2 class="h-md" style="margin:12px 0 14px">${feat.title}</h2>
+        <p style="color:var(--muted)">${feat.excerpt}</p>
+        <div style="font-family:var(--font-mono);font-size:.78rem;color:var(--muted);margin-top:18px;display:flex;gap:14px"><span>${feat.author}</span><span>·</span><span>${feat.date}</span><span>·</span><span>${feat.read} read</span></div>
+      </div>
+    </a>
+    <div class="blog-grid">${rest}</div>
+  </div></section>
+
+  ${ctaBand()}`;
+}
+
+function pageBlogDetail(id){
+  const b = BLOG.find(x=>x.id===Number(id));
+  if(!b) return page404();
+  const body = b.body.map(seg=>{
+    if(seg[0]==='p') return `<p>${seg[1]}</p>`;
+    if(seg[0]==='h2') return `<h2>${seg[1]}</h2>`;
+    if(seg[0]==='h3') return `<h3>${seg[1]}</h3>`;
+    if(seg[0]==='blockquote') return `<blockquote>${seg[1]}</blockquote>`;
+    if(seg[0]==='ul') return `<ul>${seg[1].map(li=>`<li>${li}</li>`).join('')}</ul>`;
+    return '';
+  }).join('');
+  const more = BLOG.filter(x=>x.id!==b.id).slice(0,3);
+  return `
+  <section class="detail-hero"><div class="wrap" style="max-width:820px">
+    <div class="crumb"><a href="#/">Home</a><span class="sep">/</span><a href="#/blog">Blog</a><span class="sep">/</span><span style="color:var(--text)">${b.cat}</span></div>
+    <span class="eyebrow" data-hero>${b.cat}</span>
+    <h1 data-split style="margin:18px 0 22px;font-size:clamp(2.2rem,5.5vw,4rem)">${b.title}</h1>
+    <div data-hero style="font-family:var(--font-mono);font-size:.82rem;color:var(--muted);display:flex;gap:16px;flex-wrap:wrap">
+      <span>By ${b.author}</span><span>·</span><span>${b.date}</span><span>·</span><span>${b.read} read</span>
+    </div>
+  </div></section>
+  <section class="section-tight"><div class="wrap">
+    <div class="media reveal" data-parallax-wrap style="aspect-ratio:21/9;margin-bottom:50px"><img data-parallax loading="lazy" src="${IMG('bloghero'+b.id,1400,600)}" alt="${b.title}"></div>
+    <article class="article reveal">${body}
+      <hr class="seam-line" style="margin:50px 0 30px">
+      <p style="color:var(--muted);font-size:.95rem">Want this kind of thinking applied to your brand? <a href="#/contact" style="color:var(--accent)">Start a project ↗</a></p>
+    </article>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Keep reading</span><h2 class="h-md reveal" style="margin-top:14px">More from the blog</h2></div></div>
+    <div class="blog-grid">${more.map(m=>blogCard(m)).join('')}</div>
+  </div></section>`;
+}
+
+/* ============================================================
+   PAGE: LOCATION (enlarged)
+   ============================================================ */
+function pageLocation(){
+  const mapSrc = 'https://www.google.com/maps?q=Gulshan,Dhaka,Bangladesh&z=13&output=embed';
+  return `
+  <section class="detail-hero"><div class="wrap">
+    <span class="eyebrow" data-hero>Location</span>
+    <h1 data-split style="margin:20px 0">Find us in Dhaka.</h1>
+    <p class="lead" data-hero>We work with clients worldwide, but our roots are here. Drop by, or reach out from anywhere.</p>
+  </div></section>
+  <section class="section-tight"><div class="wrap">
+    <div class="loc-grid">
+      <div class="loc-info reveal">
+        <div class="loc-item" style="border-top:none;padding-top:0"><span class="k">Studio</span><span class="v">Techtonicstack Agency</span></div>
+        <div class="loc-item"><span class="k">Address</span><span class="v">Gulshan, Dhaka 1212<br>Bangladesh</span></div>
+        <div class="loc-item"><span class="k">Email</span><span class="v">hello@techtonicstack.agency</span></div>
+        <div class="loc-item"><span class="k">Phone</span><span class="v">+880 1XXX-XXXXXX</span></div>
+        <div class="loc-item"><span class="k">Hours</span><span class="v">Sun–Thu · 10:00–19:00</span></div>
+        <div class="loc-item"><span class="k">Founder</span><span class="v">Kamrunnaha Poly · SEO Specialist</span></div>
+        <a href="#/contact" class="btn btn-seam" style="margin-top:24px;justify-content:center" data-cursor>Book a meeting ↗</a>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe src="${mapSrc}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Techtonicstack Agency location"></iframe>
+      </div>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">Working together</span><h2 class="h-lg reveal" style="margin-top:16px">Local roots, global reach</h2></div></div>
+    <div class="grid g-3">
+      ${[['Local & global','Based in Dhaka, delivering for clients across 12 countries.'],
+         ['Async-friendly','Clear updates and dashboards mean timezones are never a blocker.'],
+         ['Come say hello','Prefer to meet in person? Our studio door is open by appointment.'],
+         ['Fast response','We reply to new enquiries within one business day, always.'],
+         ['Flexible meetings','Video calls in your timezone, or in-person in Dhaka.'],
+         ['Trusted partner','Long-term relationships, not one-off transactions.']]
+        .map((c,i)=>`<div class="card reveal reveal-d${(i%3)+1}"><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join('')}
+    </div>
+  </div></section>
+  ${faqBlock()}`;
+}
+
+/* ============================================================
+   PAGE: CONTACT (enlarged)
+   ============================================================ */
+function pageContact(){
+  const svcOptions = TOP_SERVICES.map(s=>`<option value="${NODES[s].title}">${NODES[s].title}</option>`).join('');
+  return `
+  <section class="detail-hero"><div class="wrap">
+    <span class="eyebrow" data-hero>Contact</span>
+    <h1 data-split style="margin:20px 0">Let's start a project.</h1>
+    <p class="lead" data-hero>Tell us what you're building. We'll get back within one business day with next steps.</p>
+  </div></section>
+  <section class="section-tight"><div class="wrap">
+    <div class="two-col">
+      <div class="reveal">
+        <div class="form-ok" id="formOk">
+          <div class="grad-text" style="font-size:2rem;font-family:var(--font-display);font-weight:800;margin-bottom:10px">Message received ✦</div>
+          <p style="color:var(--muted)">Thanks — your project brief is in. We'll reach out within one business day.</p>
+          <button class="btn btn-ghost" style="margin-top:22px" onclick="document.getElementById('formOk').classList.remove('show');document.getElementById('contactForm').style.display='grid';">Send another</button>
+        </div>
+        <form class="form-grid" id="contactForm" novalidate>
+          <div class="field"><label>Name</label><input name="name" type="text" placeholder="Your full name" required><span class="err">Please enter your name</span></div>
+          <div class="field"><label>Email</label><input name="email" type="email" placeholder="you@company.com" required><span class="err">Enter a valid email</span></div>
+          <div class="field"><label>Phone</label><input name="phone" type="tel" placeholder="+880 ..."><span class="err">Please enter your phone</span></div>
+          <div class="field"><label>Service type</label><select name="service" required><option value="" disabled selected>Select a service</option>${svcOptions}<option value="Not sure yet">Not sure yet</option></select><span class="err">Please choose a service</span></div>
+          <div class="field"><label>Budget</label><select name="budget"><option value="" disabled selected>Select a range</option><option>Under $1k</option><option>$1k – $5k</option><option>$5k – $15k</option><option>$15k – $50k</option><option>$50k+</option></select><span class="err">Please select a budget</span></div>
+          <div class="field"><label>Timeline</label><select name="timeline"><option value="" disabled selected>Select a timeline</option><option>ASAP</option><option>1–3 months</option><option>3–6 months</option><option>Just exploring</option></select><span class="err">Please select a timeline</span></div>
+          <div class="field full"><label>Project details</label><textarea name="details" placeholder="Tell us about your goals, current situation and what success looks like..." required></textarea><span class="err">Please add some details</span></div>
+          <div class="field full"><button type="submit" class="btn btn-seam" style="justify-content:center" data-cursor>Send project brief <span class="arrow">↗</span></button></div>
+        </form>
+      </div>
+      <div class="side-card reveal">
+        <h4>Prefer email?</h4>
+        <p style="color:var(--muted);font-size:.92rem;margin:8px 0 18px">Reach us directly and we'll take it from there.</p>
+        <div class="row"><span>Email</span><span>hello@techtonicstack.agency</span></div>
+        <div class="row"><span>Location</span><span>Dhaka, BD</span></div>
+        <div class="row"><span>Response</span><span>Within 1 business day</span></div>
+        <div class="row"><span>Founder</span><span>Kamrunnaha Poly</span></div>
+        <hr class="seam-line" style="margin:22px 0">
+        <p style="color:var(--muted);font-size:.86rem">Not sure which service fits? Just say what you're trying to achieve — we'll point you the right way.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow reveal">What happens next</span><h2 class="h-lg reveal" style="margin-top:16px">From hello to kickoff</h2></div></div>
+    ${processStrata([
+      ['You reach out','Send your brief through the form or email. The more context, the better.'],
+      ['We reply fast','Within one business day, we\u2019ll respond to book a discovery call.'],
+      ['Discovery call','We dig into your goals, constraints and what success looks like.'],
+      ['Proposal & kickoff','A clear scope, timeline and quote — then we get to work.']
+    ])}
+  </div></section>
+
+  ${faqBlock()}`;
+}
+
+function page404(){
+  return `<section class="detail-hero" style="min-height:70vh;display:flex;align-items:center"><div class="wrap" style="text-align:center">
+    <div class="grad-text" style="font-family:var(--font-display);font-weight:800;font-size:clamp(4rem,18vw,12rem);line-height:1">404</div>
+    <p class="lead" style="margin:20px auto 30px">This layer doesn't exist. Let's get you back to solid ground.</p>
+    <a href="#/" class="btn btn-seam" data-cursor>Back home ↗</a>
+  </div></section>`;
+}
+
+/* ============================================================
+   ROUTER
+   ============================================================ */
+const routes = [
+  [/^\/?$/,                 ()=>pageHome()],
+  [/^\/about$/,             ()=>pageAbout()],
+  [/^\/services$/,          ()=>pageServices()],
+  [/^\/service\/([\w-]+)$/, m=>pageNode(m[1])],
+  [/^\/portfolio$/,         ()=>pagePortfolio()],
+  [/^\/portfolio\/(\d+)$/,  m=>pagePortfolioDetail(m[1])],
+  [/^\/blog$/,              ()=>pageBlog()],
+  [/^\/blog\/(\d+)$/,       m=>pageBlogDetail(m[1])],
+  [/^\/location$/,          ()=>pageLocation()],
+  [/^\/contact$/,           ()=>pageContact()]
+];
+function currentPath(){ let h = location.hash.replace(/^#/,''); return h||'/'; }
+function resolve(path){ for(const [re,fn] of routes){ const m = path.match(re); if(m) return fn(m); } return page404(); }
+function setActiveNav(path){
+  document.querySelectorAll('#desktopNav .nav-link').forEach(a=>{
+    const r = a.getAttribute('data-route'); if(!r) return;
+    const active = (r==='/'&&path==='/') || (r!=='/'&&path.startsWith(r));
+    a.classList.toggle('active', active);
+  });
+}
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hasGSAP = typeof window.gsap !== 'undefined';
+if(hasGSAP && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+let lenis = null;
+
+let firstLoad = true;
+function render(){
+  const app = document.getElementById('app');
+  const path = currentPath();
+  const draw = ()=>{
+    if(hasGSAP && window.ScrollTrigger){ ScrollTrigger.getAll().forEach(t=>t.kill()); }
+    app.innerHTML = resolve(path);
+    app.classList.remove('leaving');
+    if(lenis){ lenis.scrollTo(0,{immediate:true}); } else { window.scrollTo(0,0); }
+    setActiveNav(path); closeMobile();
+    initAnim(); initCounters(); initFaq(); initPortfolioFilter(); initContactForm(); bindCursorTargets();
+    if(hasGSAP && window.ScrollTrigger) ScrollTrigger.refresh();
+  };
+  if(firstLoad){ firstLoad=false; draw(); return; }
+  app.classList.add('leaving');
+  setTimeout(draw, 260);
+}
+
+/* ============================================================
+   GSAP ANIMATIONS
+   ============================================================ */
+function splitWords(el){
+  const text = el.textContent; el.innerHTML='';
+  text.split(/(\s+)/).forEach(chunk=>{
+    if(chunk==='') return;
+    if(/^\s+$/.test(chunk)){ el.appendChild(document.createTextNode(chunk)); return; }
+    const mask=document.createElement('span'); mask.className='word-mask';
+    const inner=document.createElement('span'); inner.className='wi'; inner.textContent=chunk;
+    mask.appendChild(inner); el.appendChild(mask);
+  });
+  return el.querySelectorAll('.wi');
+}
+function initAnim(){
+  const revealEls = document.querySelectorAll('.reveal, [data-reveal]');
+  const heroEls = document.querySelectorAll('[data-hero]');
+  const splitEls = document.querySelectorAll('[data-split]');
+
+  if(!hasGSAP || reduced){
+    revealEls.forEach(e=>e.classList.add('in'));
+    heroEls.forEach(e=>{e.style.opacity=1;e.style.transform='none';});
+    return;
+  }
+
+  // hero headline: masked word-by-word reveal + entrance
+  const tl = gsap.timeline({defaults:{ease:'expo.out'}});
+  splitEls.forEach(el=>{
+    const words = splitWords(el);
+    tl.from(words,{yPercent:115,duration:1.1,stagger:.08},0);
+  });
+  if(heroEls.length){
+    tl.from(heroEls,{y:28,opacity:0,duration:.9,stagger:.09}, splitEls.length?0.2:0);
+  }
+
+  // floating hero orb
+  const orb=document.querySelector('.hero-orb');
+  if(orb) gsap.to(orb,{y:40,x:-26,scale:1.12,duration:7,repeat:-1,yoyo:true,ease:'sine.inOut'});
+
+  // scroll-triggered masked reveal for section headings
+  document.querySelectorAll('.sec-head .h-lg, .sec-head .h-md').forEach(h=>{
+    if(!h.classList.contains('reveal')) return;
+    h.classList.remove('reveal'); h.classList.add('done-anim');
+    const words = splitWords(h);
+    gsap.from(words,{yPercent:118,duration:1,ease:'expo.out',stagger:.05,
+      scrollTrigger:{trigger:h,start:'top 90%',once:true}});
+  });
+
+  // batched, staggered scroll reveals
+  const batchTargets = [...revealEls].filter(el=>
+    !el.hasAttribute('data-hero') && !el.hasAttribute('data-split') && !el.classList.contains('done-anim'));
+  gsap.set(batchTargets,{y:50,opacity:0,scale:.985});
+  ScrollTrigger.batch(batchTargets,{
+    start:'top 90%',
+    onEnter:b=>gsap.to(b,{y:0,opacity:1,scale:1,duration:1,ease:'power4.out',stagger:.09,overwrite:true}),
+    once:true
+  });
+
+  // image clip-path reveal (only decorative/gallery media, never feature/parallax images)
+  document.querySelectorAll('.media:not(.reveal):not([data-parallax-wrap])').forEach(m=>{
+    gsap.fromTo(m,{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',duration:1.1,ease:'power4.out',
+      scrollTrigger:{trigger:m,start:'top 92%',once:true}});
+  });
+
+  // late-loading images shift layout — refresh triggers so nothing stays hidden
+  let rt; const refresh=()=>{ clearTimeout(rt); rt=setTimeout(()=>ScrollTrigger.refresh(),120); };
+  document.querySelectorAll('.media img,[data-parallax]').forEach(img=>{
+    if(!img.complete) img.addEventListener('load',refresh,{once:true});
+    img.addEventListener('error',refresh,{once:true});
+  });
+
+  // image parallax (depth)
+  document.querySelectorAll('[data-parallax]').forEach(img=>{
+    const wrap = img.closest('[data-parallax-wrap]')||img.parentElement;
+    gsap.fromTo(img,{yPercent:-9,scale:1.14},{yPercent:9,scale:1.14,ease:'none',
+      scrollTrigger:{trigger:wrap,start:'top bottom',end:'bottom top',scrub:true}});
+  });
+
+  // service rows: subtle slide-in from left
+  document.querySelectorAll('.svc-row').forEach(row=>{
+    gsap.from(row,{x:-28,opacity:0,duration:.8,ease:'power3.out',
+      scrollTrigger:{trigger:row,start:'top 93%',once:true}});
+  });
+
+  // video showreel: cinematic reveal + scroll zoom
+  document.querySelectorAll('.reel').forEach(r=>{
+    gsap.fromTo(r,{scale:.9,opacity:0,y:40},{scale:1,opacity:1,y:0,duration:1.2,ease:'power3.out',
+      scrollTrigger:{trigger:r,start:'top 85%',once:true}});
+    const vid=r.querySelector('video');
+    if(vid) gsap.fromTo(vid,{scale:1.18},{scale:1,ease:'none',
+      scrollTrigger:{trigger:r,start:'top bottom',end:'bottom top',scrub:true}});
+  });
+
+  // site-wide image zoom-settle on reveal (non-parallax images)
+  document.querySelectorAll('.pf-thumb img, .blog-thumb img, .masonry .media img').forEach(img=>{
+    gsap.fromTo(img,{scale:1.2},{scale:1,duration:1.5,ease:'power3.out',
+      scrollTrigger:{trigger:img.closest('.media,.pf-thumb,.blog-thumb')||img,start:'top 93%',once:true}});
+  });
+
+  initMagnetic();
+}
+
+/* magnetic buttons */
+function initMagnetic(){
+  if(reduced || !hasGSAP || window.matchMedia('(pointer:coarse)').matches) return;
+  document.querySelectorAll('.btn').forEach(btn=>{
+    if(btn.dataset.mag) return; btn.dataset.mag='1'; btn.classList.add('magnetic');
+    const xTo=gsap.quickTo(btn,'x',{duration:.5,ease:'power3'});
+    const yTo=gsap.quickTo(btn,'y',{duration:.5,ease:'power3'});
+    btn.addEventListener('mousemove',e=>{ const r=btn.getBoundingClientRect(); xTo((e.clientX-(r.left+r.width/2))*.3); yTo((e.clientY-(r.top+r.height/2))*.45); });
+    btn.addEventListener('mouseleave',()=>{ xTo(0); yTo(0); });
+  });
+}
+
+/* scroll progress bar */
+function initScrollProgress(){
+  const bar=document.getElementById('scrollProg'); if(!bar) return;
+  const upd=()=>{ const h=document.documentElement.scrollHeight-window.innerHeight; bar.style.width=(h>0?(window.scrollY/h)*100:0)+'%'; };
+  window.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); upd();
+}
+
+function initCounters(){
+  const els = document.querySelectorAll('[data-count]');
+  const run = (el)=>{
+    const target = +el.getAttribute('data-count');
+    if(reduced){ el.textContent = target + suffixFor(el); return; }
+    const dur=1400, start=performance.now();
+    const step=(now)=>{ const t=Math.min((now-start)/dur,1); const e=1-Math.pow(1-t,3);
+      el.textContent=Math.round(target*e)+suffixFor(el); if(t<1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  const io=new IntersectionObserver((ents)=>{ents.forEach(en=>{if(en.isIntersecting){run(en.target);io.unobserve(en.target);}});},{threshold:.5});
+  els.forEach(e=>io.observe(e));
+}
+function suffixFor(el){
+  const l=el.parentElement.querySelector('.l'); const t=l?l.textContent:'';
+  if(/%|retention/i.test(t)) return '%';
+  if(/countr|discipl|line|year|case|team|specialist/i.test(t)) return '+';
+  return '+';
+}
+
+function initFaq(){
+  document.querySelectorAll('[data-faq]').forEach(item=>{
+    item.addEventListener('click',()=>item.classList.toggle('open'));
+  });
+}
+function initPortfolioFilter(){
+  const grid=document.getElementById('pfGrid'); if(!grid) return;
+  document.querySelectorAll('.pf-filter').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('.pf-filter').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f=btn.getAttribute('data-filter');
+      grid.querySelectorAll('.pf-item').forEach(item=>{
+        const show=f==='All'||item.getAttribute('data-cat')===f;
+        item.style.display=show?'':'none';
+      });
+      if(hasGSAP && window.ScrollTrigger) ScrollTrigger.refresh();
+    });
+  });
+}
+function initContactForm(){
+  const form=document.getElementById('contactForm'); if(!form) return;
+  form.addEventListener('submit',(e)=>{
+    e.preventDefault(); let ok=true;
+    form.querySelectorAll('[required]').forEach(inp=>{
+      const field=inp.closest('.field'); let valid=inp.value.trim()!=='';
+      if(inp.type==='email'&&valid) valid=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inp.value);
+      field.classList.toggle('invalid',!valid); if(!valid) ok=false;
+    });
+    if(!ok){ const bad=form.querySelector('.invalid input,.invalid select,.invalid textarea'); if(bad) bad.focus(); return; }
+    form.style.display='none';
+    const okBox=document.getElementById('formOk'); okBox.classList.add('show');
+    okBox.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'}); form.reset();
+  });
+  form.querySelectorAll('input,select,textarea').forEach(inp=>{
+    inp.addEventListener('input',()=>inp.closest('.field').classList.remove('invalid'));
+    inp.addEventListener('change',()=>inp.closest('.field').classList.remove('invalid'));
+  });
+}
+
+/* ---------- chrome: header, mobile, cursor, preloader ---------- */
+function initHeader(){
+  const header=document.getElementById('header');
+  const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>30);
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+}
+function initMobile(){
+  const burger=document.getElementById('burger'); const menu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',()=>{ const open=menu.classList.toggle('open'); burger.classList.toggle('open',open); document.body.classList.toggle('no-scroll',open); if(lenis){ open?lenis.stop():lenis.start(); } });
+  menu.addEventListener('click',(e)=>{ if(e.target.closest('a')) closeMobile(); });
+}
+function closeMobile(){
+  const menu=document.getElementById('mobileMenu'); const burger=document.getElementById('burger');
+  if(menu){ menu.classList.remove('open'); burger.classList.remove('open'); document.body.classList.remove('no-scroll'); if(lenis) lenis.start(); }
+}
+function initCursor(){
+  if(reduced||window.matchMedia('(pointer:coarse)').matches) return;
+  const dot=document.getElementById('cursor'); const ring=document.getElementById('cursorRing');
+  let rx=0,ry=0,mx=0,my=0;
+  window.addEventListener('mousemove',(e)=>{ mx=e.clientX;my=e.clientY; dot.style.left=mx+'px'; dot.style.top=my+'px'; });
+  const loop=()=>{ rx+=(mx-rx)*.18; ry+=(my-ry)*.18; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(loop); };
+  loop();
+}
+function bindCursorTargets(){
+  document.querySelectorAll('[data-cursor],a,button').forEach(el=>{
+    if(el.dataset.cbound) return; el.dataset.cbound='1';
+    el.addEventListener('mouseenter',()=>document.body.classList.add('cursor-hover'));
+    el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+  });
+}
+function initPreload(){
+  const pre=document.getElementById('preload'); const pct=document.getElementById('plPct'); let p=0;
+  const iv=setInterval(()=>{ p+=Math.random()*18; if(p>=100){p=100;clearInterval(iv);} pct.textContent=String(Math.floor(p)).padStart(2,'0')+'%'; },140);
+  setTimeout(()=>pre.classList.add('done'), reduced?200:1700);
+}
+
+/* smooth scroll (Lenis) */
+function initLenis(){
+  if(reduced || typeof Lenis === 'undefined') return;
+  lenis = new Lenis({ lerp:0.085, wheelMultiplier:1, smoothWheel:true, touchMultiplier:1.6 });
+  if(hasGSAP && window.ScrollTrigger){
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time)=>{ lenis.raf(time*1000); });
+    gsap.ticker.lagSmoothing(0);
+  } else {
+    const raf=(t)=>{ lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+  }
+}
+
+/* ============================================================
+   BOOT
+   ============================================================ */
+function boot(){
+  renderNav(); renderMobile(); renderFooter();
+  initLenis(); initHeader(); initMobile(); initCursor(); initPreload(); initScrollProgress();
+  window.addEventListener('hashchange', render);
+  if(hasGSAP && window.ScrollTrigger) window.addEventListener('load',()=>ScrollTrigger.refresh());
+  render();
+}
+document.addEventListener('DOMContentLoaded', boot);
+
+</script>
+</body>
+</html>
